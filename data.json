@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-11-29T10:09:43Z",
-  "updatedAtLabel": "자동 갱신: 2026.11.29 19:09 (한국시간)",
+  "updatedAtISO": "2026-11-29T19:06:18Z",
+  "updatedAtLabel": "자동 갱신: 2026.11.30 04:06 (한국시간)",
   "us10y": 4.85,
   "us30y": 5.24,
   "fedFundsLow": 3.75,
   "fedFundsHigh": 4.0,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1333.9,
-  "usdJpy": 159.51,
-  "jpyKrw100": 836.22,
+  "usdKrw": 1333.0,
+  "usdJpy": 159.54,
+  "jpyKrw100": 835.54,
   "indices": {
     "kospi": {
       "value": 4915.68,
