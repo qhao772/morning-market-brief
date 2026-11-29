@@ -1,6 +1,6 @@
 {
-  "updatedAtISO": "2026-11-28T20:50:07Z",
-  "updatedAtLabel": "자동 갱신: 2026.11.29 05:50 (한국시간)",
+  "updatedAtISO": "2026-11-29T01:56:32Z",
+  "updatedAtLabel": "자동 갱신: 2026.11.29 10:56 (한국시간)",
   "us10y": 4.85,
   "us30y": 5.24,
   "fedFundsLow": 3.75,
@@ -35,6 +35,18 @@
   "issues": [
     {
       "tag": "시장 뉴스",
+      "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려 - YTN",
+      "source": "YTN",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SWkRQOFI4QjByNU1OdTN6N3B5WHRfenFrX1JnWW4tR3R1eWVLcVZ1Y1JaZlhQbmZTRFlickoxMDBLMmhLaFJLcGpoa1JUbFlJNGx4LXl6dDdVbkZ3NUQ1RnhIdk0yNHNLa3pMRk1pMA?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "美 가계 금융자산 40%가 미국 주식…AI주 급락에도 증시 떠나지 않았다 - 조선일보",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSnR5VGtPTnRFOVh2cHJwN3NNNVVBd1d2aklLX0g3Z1RtSXVfT3F3UkdpeURud05kMm5HSHZtOWdCVW4tcFBJdW9zQndEbFdoYWh2dzN2SjdPT1BFdWQ5X1dTWDVvb2JWTGZHNmtGeGQyQXEyckIybGtGbWZRUF85Y3NBajZfNFpk?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "미국 증시 급락, 아직 바닥이 아니라고요? - 네이버페이 머니스토리",
       "source": "네이버페이 머니스토리",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nbDlJQnV4bzlYbE5RaExkUFpkOEpCcjFuRWlCV2EzYjlKVmxIc2lYclIzaXE5bDYwVEZWZU9UX3ctVGV6VWRfWDF0UnVGaEhubkk5aEJCRGE?oc=5"
@@ -47,21 +59,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "AI주 급락에도 美개미 '사자'…가계 금융자산 중 주식 비중 최고 - 매일경제 마켓",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuTG1BZXpaalJ1YTBRSkNQeTdGOGRhUm82eXl6R2toUUFiSHExcks4OW5LOHJNVTQwc25YNGMwcFFyaTh5V0hTOFZ2YlhYLXVYbnc?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "나스닥 2만4000선 회복…뉴욕증시 연말 반등 시동 - 제민일보",
-      "source": "제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90TzFLM2R6ZGs4U09QanNjdElGN05xTHFQVkppRkQ2N28zSktoMG8xcmxSNzVxZ3VjaEhUWDJNUC1hMEE5dUp1bVcyVGtKQ1lJUkhPLVRkczBpczBPTzd0S21qeG1rUQ?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "26년 12월 이달의 ETF: 요즘 증시 너무 어렵다면? 알아서 분산투자 해주는 ETF가 있어요 📊 - 뉴닉",
-      "source": "뉴닉",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yQ0VNZUctbW05aDkxZlJaNU9GYXRkTWNhMExFNGV0ZDlTNTVqbG16YzZmX3VyNWh5MkhtMmpVX1FZY1ZzYkxWanRzVl9uRzlqRkZOU3Fn?oc=5"
+      "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목 - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
