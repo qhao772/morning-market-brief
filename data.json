@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-11-29T19:06:18Z",
-  "updatedAtLabel": "자동 갱신: 2026.11.30 04:06 (한국시간)",
+  "updatedAtISO": "2026-11-30T01:52:37Z",
+  "updatedAtLabel": "자동 갱신: 2026.11.30 10:52 (한국시간)",
   "us10y": 4.85,
   "us30y": 5.24,
   "fedFundsLow": 3.75,
   "fedFundsHigh": 4.0,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1333.0,
-  "usdJpy": 159.54,
-  "jpyKrw100": 835.54,
+  "usdKrw": 1341.15,
+  "usdJpy": 159.5,
+  "jpyKrw100": 840.87,
   "indices": {
     "kospi": {
-      "value": 4915.68,
-      "changePct": 4.34
+      "value": 5089.85,
+      "changePct": 3.54
     },
     "kosdaq": {
-      "value": 708.99,
-      "changePct": 8.13
+      "value": 726.49,
+      "changePct": 2.47
     },
     "sp500": {
       "value": 7297.49,
@@ -35,33 +35,33 @@
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려 - YTN",
-      "source": "YTN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XcTNDWW01WjlMXzMyRVJuLTVlS3dNdi1sTGd0dUVuZXFHck9COS1uWnFGeEFhM05KRzFfNnFoX1dnYTNibEd6SHg4NDVEUERTYjRCRktjNjE0Z0ZmTnc?oc=5"
+      "title": "AI·반도체주 반등에 다시 살아난 미국 증시 - 네이버페이 머니스토리",
+      "source": "네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QR29LemJEaGM4eWVPX3ZWZUxRMjNHc1pQTEVQQXRoQ0otSDlqMWdmdkNMQ0xvZGFvcmExTkc5QUNicWtjRWd1RWRmcnlhTHhYZHEzSHVPZ0Q?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "美 가계 금융자산 40%가 미국 주식…AI주 급락에도 증시 떠나지 않았다 - 조선일보",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSnR5VGtPTnRFOVh2cHJwN3NNNVVBd1d2aklLX0g3Z1RtSXVfT3F3UkdpeURud05kMm5HSHZtOWdCVW4tcFBJdW9zQndEbFdoYWh2dzN2SjdPT1BFdWQ5X1dTWDVvb2JWTGZHNmtGeGQyQXEyckIybGtGbWZRUF85Y3NBajZfNFpk?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[미국 주식 돋보기] AI비서 도입 확산에 … 美보안주 옥타 강세 - 매일경제 마켓",
+      "title": "“10달러로 100달러 주식에 투자”…美 주식 토큰, 80%는 ‘잘게 나누기’ - 매일경제 마켓",
       "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ta0FLWUF1bWdfR0RUdXJxUzFLb1UydjA0S2xzajJOLVFkSlFFV2hEcXk4X1JrSHFuaWZnbjFQRXNzYUF3X05KSm9LZzB0RzdMRHc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBTGxzbklTcVZhc1FlVWNyS0xzNmJRLVNlTVZYSGJaUnA0NkZhQ1FLVFBqUkc3V09jR1RLWGNhSkxwMFhBbEo2S3BYU3BlN1ZDckE?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 급락에도 가계 주식 비중 사상 최고…경제 전반에 자산가격 위험 확대 - 아시아투데이",
-      "source": "아시아투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NOS01S2pubkxXSVVhN25mTzB4bmtyWmRpa0ZkSThoNGRjekk5SWZ6TlF3VDJJdVI1STI4U1ZzMU1nOGVjSHRZc3h1YldCYUExS1c5dGN6LWFwcW5GM1BCdEtsbF8tUmlKTF9mX2F3?oc=5"
+      "title": "프랑스 제친 K-뷰티, 전용 상장지수펀드로 미국 증시 입성 - 글로벌이코노믹",
+      "source": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnM5dlczUXJic3ZPS0lRVUFKWTgyUDdsbWZwT2RoWG16UWVBTncwc0hMSnJxbnQzQllaNFgyek5FSXRVUVc1Qk1kVnRnQmYtSHRMUU1rcGN1eWVRMGg1Z0pBeGgzZTZNUTN1QUg3bUdoaWY1cjZxTFpsZmdJZm4ydEJXMkwxU1Fi?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "[미국증시] 美 은행 파산에도…CTA 7527 넘으면 매수 - 자본시장뉴스",
-      "source": "자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85VGNlUE5BckxwOWU5SkVQYVBJYm1RX2Fmb1lrdzFFWmx2eWl5UzZOMENHVUdxei0zcldHZjVfbjVmeGJDM3RTUEctR1dxTHByal9jSzdZYUh3LWlPLUJRTElMdUkzdkk?oc=5"
+      "title": "11월 30일(월) 오전 브리핑(미국 증시) - 데일리바이트(DAILY BYTE)",
+      "source": "데일리바이트(DAILY BYTE)",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcDJZcGpQSXV3S3FMcmNPS1l1dUpoWlVYckR3Y2xMbWh6VDRNUDh6bXFVMFIxb3B0RnloVEpzLVAtSTVjYUtQcEh3bW1wTGRKMXBVbm1QRWdBcDBGSU9pdlBFSVJzQkJOcF9Rd0p5MXV3UlROM3N4NkYwZFNhOTZETWJR?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "日 증시, 美 강세장 훈풍에 1%대 상승 - KB Think",
+      "source": "KB Think",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxUVVqYjBvQXlaVXBfaHliYTdQNE1yRzBZU0RQSUM4WEpLMnBiRXBaUlZFQlVvdXk3MTVxMFBmMGpTN3pPa2JBSENIeVFaZWYtUFFNdnpFRlEyTnU3UVhieWVPM2pzdjd1TXo5bDItNFZjZw?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
