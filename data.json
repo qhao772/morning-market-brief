@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-11-30T01:52:37Z",
-  "updatedAtLabel": "자동 갱신: 2026.11.30 10:52 (한국시간)",
+  "updatedAtISO": "2026-11-30T11:25:23Z",
+  "updatedAtLabel": "자동 갱신: 2026.11.30 20:25 (한국시간)",
   "us10y": 4.85,
   "us30y": 5.24,
   "fedFundsLow": 3.75,
   "fedFundsHigh": 4.0,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1341.15,
-  "usdJpy": 159.5,
-  "jpyKrw100": 840.87,
+  "usdKrw": 1329.12,
+  "usdJpy": 159.69,
+  "jpyKrw100": 832.3,
   "indices": {
     "kospi": {
-      "value": 5089.85,
-      "changePct": 3.54
+      "value": 5221.17,
+      "changePct": 6.21
     },
     "kosdaq": {
-      "value": 726.49,
-      "changePct": 2.47
+      "value": 736.55,
+      "changePct": 3.89
     },
     "sp500": {
       "value": 7297.49,
@@ -35,9 +35,21 @@
   "issues": [
     {
       "tag": "시장 뉴스",
+      "title": "미래운용, '미국3개지수액티브 ETF' 출격···흔들리는 미국 증시 해법될까 - 톱데일리",
+      "source": "톱데일리",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TOWwyY3pQa3Ryckhvbk53UHJscFoyNGVacURuekljMW92RGdhdXpXbVZSX0xyckRBTmJ4RzFYLUE4dFppRGVsUFF1VGVwQWdk?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "AI·반도체주 반등에 다시 살아난 미국 증시 - 네이버페이 머니스토리",
       "source": "네이버페이 머니스토리",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QR29LemJEaGM4eWVPX3ZWZUxRMjNHc1pQTEVQQXRoQ0otSDlqMWdmdkNMQ0xvZGFvcmExTkc5QUNicWtjRWd1RWRmcnlhTHhYZHEzSHVPZ0Q?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "원-엔화 환율, 소폭 하락하면서 837원 중반대 기록…달러-엔화 환율은 미국 증시 강세에 159엔 중반대로 하락 - 산업일보",
+      "source": "산업일보",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBqSmxUSjdqX1ZyNlNveVZkMUtDaFRwNzJvV09lYnVQdjh1bnlMdURSazFuM09jVDFxNlg1dVNtWGtidnVO?oc=5"
     },
     {
       "tag": "시장 뉴스",
@@ -47,21 +59,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "프랑스 제친 K-뷰티, 전용 상장지수펀드로 미국 증시 입성 - 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnM5dlczUXJic3ZPS0lRVUFKWTgyUDdsbWZwT2RoWG16UWVBTncwc0hMSnJxbnQzQllaNFgyek5FSXRVUVc1Qk1kVnRnQmYtSHRMUU1rcGN1eWVRMGg1Z0pBeGgzZTZNUTN1QUg3bUdoaWY1cjZxTFpsZmdJZm4ydEJXMkwxU1Fi?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "11월 30일(월) 오전 브리핑(미국 증시) - 데일리바이트(DAILY BYTE)",
-      "source": "데일리바이트(DAILY BYTE)",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcDJZcGpQSXV3S3FMcmNPS1l1dUpoWlVYckR3Y2xMbWh6VDRNUDh6bXFVMFIxb3B0RnloVEpzLVAtSTVjYUtQcEh3bW1wTGRKMXBVbm1QRWdBcDBGSU9pdlBFSVJzQkJOcF9Rd0p5MXV3UlROM3N4NkYwZFNhOTZETWJR?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "日 증시, 美 강세장 훈풍에 1%대 상승 - KB Think",
-      "source": "KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxUVVqYjBvQXlaVXBfaHliYTdQNE1yRzBZU0RQSUM4WEpLMnBiRXBaUlZFQlVvdXk3MTVxMFBmMGpTN3pPa2JBSENIeVFaZWYtUFFNdnpFRlEyTnU3UVhieWVPM2pzdjd1TXo5bDItNFZjZw?oc=5"
+      "title": "황금비율로 투자하는 미국 증시 \"대표지수 3개로 장기투자\" - 머니투데이",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51RkJ4dS1SeGN6SWFLRnlQM2hrRGFuUmZOdm1fTEJUVmFVSkdqY3ZHeXBxTnRMdVlUYUtrLWF1MTc2b0RIVVFFMXRfS3VoVmRlVnFBSHlvVUdpamRwdUYyN2RfVVhDMFU00gFuQVVfeXFMUEpfMU1JM2tfMWpoZl9mdlBzTzJ2andWWVAtVzVmMnNqV19FdlFMMEtkVXFHVk9QdFRzMHBKdE5YYW16cUdyM3hvWkV6VFJwWkJ6LVROdWhEOFVJR0pRQ2Zid2ZiUDNxMmE4VThDT0E?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
