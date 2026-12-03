@@ -1,67 +1,67 @@
 {
-  "updatedAtISO": "2026-12-02T16:00:26Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.03 01:00 (한국시간)",
-  "us10y": 4.93,
-  "us30y": 5.31,
+  "updatedAtISO": "2026-12-03T18:42:48Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.04 03:42 (한국시간)",
+  "us10y": 5.06,
+  "us30y": 5.41,
   "fedFundsLow": 3.75,
   "fedFundsHigh": 4.0,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1326.22,
-  "usdJpy": 160.8,
-  "jpyKrw100": 824.75,
+  "usdKrw": 1320.0,
+  "usdJpy": 160.79,
+  "jpyKrw100": 820.92,
   "indices": {
     "kospi": {
-      "value": 5348.86,
-      "changePct": 1.22
+      "value": 5518.27,
+      "changePct": 3.17
     },
     "kosdaq": {
-      "value": 732.2,
-      "changePct": 0.07
+      "value": 756.13,
+      "changePct": 3.27
     },
     "sp500": {
-      "value": 7398.65,
-      "changePct": -0.07
+      "value": 7390.27,
+      "changePct": -0.15
     },
     "nasdaq": {
-      "value": 24633.91,
-      "changePct": -0.67
+      "value": 24696.36,
+      "changePct": 0.03
     },
     "sox": {
-      "value": 9628.52,
-      "changePct": -2.58
+      "value": 9897.54,
+      "changePct": 2.81
     }
   },
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "12월 2일(수) 오전 브리핑(미국 증시) - 데일리바이트(DAILY BYTE)",
-      "source": "데일리바이트(DAILY BYTE)",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRDF0NW1ZVEl5aVJORlFoZVJVbWZVNXR2b1UwaGxKZnFPUEgzam1EQW45bmJkcE9uNTZDRnNseFRfVWtydklWYWFNc2ZQbHg0bUNmNXhUaW5rMDZNZmRyR1ZVdG1FbUtOUGhfcjZfTE1MVTFvOXdkTTVIbFYwaEU2VERB?oc=5"
+      "title": "씽크풀, 미국 증시 '왜 움직이나' AI로 한눈에… 증권사 MTS 공급 확대 - 전자신문",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vVXo5RGRFOExRcWJqei1NX01jZ3AtYUo4WHN6NGh5ZUdtUmpQX2hTQ1cxSkF4Tl9DR3ZtbFZ2by1iVHpPU3Y4elItNnJlUQ?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "신한투자증권, 7일부터 미국주식 24시간 거래 - 코리아리포트",
-      "source": "코리아리포트",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12UGJnMVVvbFZhN1Q5TXdubGtkUEJPQXBqLVo0M1JUOW1OcFA0dTlmbGFIX1Q3SkVNX3dMQnplUV82eVkwNkhMXzE2QW1wdlo2VVFxRWZCeTN1U1Z3bk9YVGxVdWNZOVBhRGdHTl9PTk0?oc=5"
+      "title": "잠들지 않는 미국 증시…국내서도 24시간 거래 열린다 - 이코노미스트",
+      "source": "이코노미스트",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xUkF5SFIzV21ka0kwUi1GQ1k3aVBFS0w3bU94WW5zNDBUVjRmYlk4dXdCUllyeGNIOEZhaXhRVGlaNHVNa044MC0zUDlqdGFzdVB0dWxHWW93OUZacDE2dnRR?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "모건스탠리 “미국 증시, 다음 상승장 시작…저점 매수할 때” - KBS 뉴스",
-      "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wWTdjamxIRnR5VHdTZFN0blVpZklfTUt3NnlJanFfOUtnOGwyMHFhc3E4UFhfcFN6ZXMxM0ZVVlRBNzBod0FubkVVVGJmdlpYMWdVc3RvOXhRcnc?oc=5"
+      "title": "미국 증시 개장 전: 스노우플레이크·Five Below 급등, C3.ai·American Eagle 급락 - Investing.com 한국어",
+      "source": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FSTV5N2hKM2tIbFZidlF2Q1l3VmloMi1kQUd5dEJrNTk4dS1BOF96VUlWVTlzWTk1X0k0NWRZdW1BelZjdFYtOTNfYTlxSG1sbEtkSnc4ZmRfdmRYbTdSNWIyLXRLNWFOSjJJQ284cjg?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "[亞증시-종합] 기술주 매수세에도 혼조…日·中↑홍콩·臺↓ - KB Think",
-      "source": "KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLaV84QzBmZlc5RWFHanRYaHhKbkxEUTdrMEZPcXA4QXBXS05YZlNaZFVYM2Nnb1VfVU04VTktZ01CVVAyRWxQMkNFc18tZ21kMU8zVGM1eTB2VG9tWDQ1VFNMNnBfWTlpWGlBdnVxRDZxUQ?oc=5"
+      "title": "[美증시 23시간] 잠들지 않는 월가…글로벌 자금 흡수 가속하나 - 연합인포맥스",
+      "source": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ta0ZOT2dXS3FZLVU5SkZ5ZDZzZjAtU01LanRHTkJ6Y21CRFRGX1pfR016aUo4b1F6VWxCYmZKTHpkek5Fd29hMEhDVU9YSGxxSS1saGVTaUx6QzBrYU5rdnpBQ1I0U1NPYV9uYzVDUFc?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미래운용, '미국3개지수액티브 ETF' 출격···흔들리는 미국 증시 해법될까 - 톱데일리",
-      "source": "톱데일리",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TOWwyY3pQa3Ryckhvbk53UHJscFoyNGVacURuekljMW92RGdhdXpXbVZSX0xyckRBTmJ4RzFYLUE4dFppRGVsUFF1VGVwQWdk?oc=5"
+      "title": "낮에도 밤에도 美 주식 산다…23시간 거래 '서학개미' 이탈 가속하나 - 뉴스핌",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NMU5Ib0t3WUhUTlR4NkhNNkUtQl90WGVibUljNWU2Y3Q2UnhxdlJpM0luN0ZhaW9oZnY2a3hWU2loWll3YmVDZi1XODlvWFE3LUVYcU9QS1N0RHlU?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
