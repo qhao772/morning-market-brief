@@ -1,6 +1,6 @@
 {
-  "updatedAtISO": "2026-12-05T10:29:02Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.05 19:29 (한국시간)",
+  "updatedAtISO": "2026-12-05T19:10:45Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.06 04:10 (한국시간)",
   "us10y": 5.08,
   "us30y": 5.42,
   "fedFundsLow": 3.75,
@@ -41,6 +41,12 @@
     },
     {
       "tag": "시장 뉴스",
+      "title": "Investing.com이 선정한 12월 7~11일 주목할 미국 주식 By Investing.com - Investing.com 한국어",
+      "source": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TdDg1ajBlMHdDZzZNNDl4Zjh2dkItN0NuLTlKb2RtUHFYcHVZaDg1RFlmM1R0Y2tSNDBqZEotVWQyZGJjNTNXbTVBNmJhOHJpMkNJQ1hadlo3ZDRuVjl2UlhOeFlmWW1wX19yUWJNbWQ?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래 - 조선일보",
       "source": "조선일보",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5"
@@ -55,13 +61,7 @@
       "tag": "시장 뉴스",
       "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스",
       "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXadIBYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXaQ?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "씽크풀, 미국 증시 '왜 움직이나' AI로 한눈에… 증권사 MTS 공급 확대 - 전자신문",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vVXo5RGRFOExRcWJqei1NX01jZ3AtYUo4WHN6NGh5ZUdtUmpQX2hTQ1cxSkF4Tl9DR3ZtbFZ2by1iVHpPU3Y4elItNnJlUQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGYlRxRVQ3ckdvN19fYjVyWlNmWFBKdFhxT2pJRWp6ZW0wYjdYOWdiWkNFQ0hDR21hQzdNQXp5MWppYnZWRy1HbkxHREExZllvNXZCT0RBWUdaejTSAWBBVV95cUxNdjltbEJmQk9KZUcxX1BVNTVkamp5VVp1R0xZOEQxX1NsNEVWdm1OSEpLSmNvTmp6OXRjZW1sdnNobHNvUkhtdHN5MUdSeUJvRERqakIxbUs2M0RaOU1wV2k?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
