@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-06T10:11:17Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.06 19:11 (한국시간)",
+  "updatedAtISO": "2026-12-06T19:09:08Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.07 04:09 (한국시간)",
   "us10y": 5.08,
   "us30y": 5.42,
   "fedFundsLow": 3.75,
   "fedFundsHigh": 4.0,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1322.7,
+  "usdKrw": 1318.08,
   "usdJpy": 160.71,
-  "jpyKrw100": 823.06,
+  "jpyKrw100": 820.18,
   "indices": {
     "kospi": {
       "value": 5241.55,
@@ -35,33 +35,33 @@
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래 - 조선일보",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5"
+      "title": "美 증시 오늘부터 23시간 거래…서학개미 '머니무브' 가속화할까 - 주간조선",
+      "source": "주간조선",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tRFVaZUVNaWZsRERYV2pEMGlEWDVBOWdnb3VXT192Sk8tSktFN0lrWUxXc2ZmdFVpQ2lYOFY0QVQ0ZVFHcWg2ZnRLUTh4S3pfQ1JzcDNHZWhTVEFrVGxQbHhoQklrSk53Y09r?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "미국 증시 하루 23시간 거래 시대 열린다…한인 투자자들 주의할 점은 > 시애틀 뉴스/핫이슈 - SeattleN",
+      "source": "SeattleN",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42NzI3NHAxcmZicUJzWGtuWnNENGdLS1hua1BoRTFmMUFndmYtY2VUclJrNEZTUVBET0lDVDA3TTlWbkVfWTIyUHp3?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "미국 주식 하세요? 이제 GMC 앱을 켜세요 - 중앙일보",
+      "source": "중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mQW5QOFU0eTFhcXhHMDdXOXlrUWJNTVlKc3ctdXQ4bGZudnpMQWRLY2RwSmVaWGZ5VFdVWjU3anhyQWMxajRfbXpXRVhRTmwtWnNaNllR?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "‘미국 주식·채권’ 개인 투자 급증…“반기 최대” - KBS 뉴스",
+      "source": "KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Wd3ZxT0tGVnRJY3o5Wmc1SWNMVGE0M0NDNzVPRllBLXhnVnRHQnZ5N2hrei12Vm5wc0V0dmlmZUtYX1hnY2hOS2JpQ0lKRlhPVkRrTTRqUDdmeHc?oc=5"
     },
     {
       "tag": "시장 뉴스",
       "title": "서학개미 낮에도 미국 주식 산다 - 매일일보",
       "source": "매일일보",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kNUI4Zm01cXNLblNQRjJ2LVk3UGplNnhQbGtoTk9wLThVTVNlNXVFRVIzNUdxMzh0UnNHSUdnMlpFNXRvaHJlMWZObGhYVmxpQ25XMndlT1plUlp6c25qT2RYeVg?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "미국 증시 '23시간 거래' 개막, 증권가 수수료 경쟁 대신 '거래 편의성'으로 승부 - 비즈니스포스트",
-      "source": "비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zUFFJNGNhLXFHbzgxT1lJSjRQcXVKYldUZmxIZVYyei16akFKNy1zSFZ4OHFIVGx5emhsMmh1cDF4SDdwcmg2TG1FT290S19ncTBiSGszYnpIRThwMjJMRF9EaGM1bl9YWXhKa19XNUhIOGs?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스TV",
-      "source": "연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "낮밤 안 가리고 미국 주식 산다…코스피 약세장 자금 이탈 우려 - 뉴스1",
-      "source": "뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aYU8yQlh4WmUtNFVPZDB0TXpWM3JCQkpBczhGTERMQmtZTHZiLS02S3FUOHY0RHJ4OUVUc29tUy1UalNEMWs3M2h5WkQ0ZTVuUjFHNUgyZEJ5Ym96a3dv?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
