@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-06T19:09:08Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.07 04:09 (한국시간)",
+  "updatedAtISO": "2026-12-07T01:48:36Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.07 10:48 (한국시간)",
   "us10y": 5.08,
   "us30y": 5.42,
   "fedFundsLow": 3.75,
   "fedFundsHigh": 4.0,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1318.08,
-  "usdJpy": 160.71,
-  "jpyKrw100": 820.18,
+  "usdKrw": 1314.56,
+  "usdJpy": 160.86,
+  "jpyKrw100": 817.2,
   "indices": {
     "kospi": {
-      "value": 5241.55,
-      "changePct": -5.01
+      "value": 5186.97,
+      "changePct": -1.04
     },
     "kosdaq": {
-      "value": 711.39,
-      "changePct": -5.92
+      "value": 705.74,
+      "changePct": -0.8
     },
     "sp500": {
       "value": 7297.07,
@@ -35,33 +35,33 @@
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "美 증시 오늘부터 23시간 거래…서학개미 '머니무브' 가속화할까 - 주간조선",
-      "source": "주간조선",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tRFVaZUVNaWZsRERYV2pEMGlEWDVBOWdnb3VXT192Sk8tSktFN0lrWUxXc2ZmdFVpQ2lYOFY0QVQ0ZVFHcWg2ZnRLUTh4S3pfQ1JzcDNHZWhTVEFrVGxQbHhoQklrSk53Y09r?oc=5"
+      "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥 - 조선일보",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3VuWl92aU02M1VCSjdtUlJMNGtkRi14Sm9SMjM0NjEzdnltRmpZT2lsa3hXeG9Mb2lhbzM2VGFiZk5reHNVeW9KU3B5SEs5R0R4bC1QSHhkY19FVGNWOUJ0WEZoWFhmaVY0b2I3b0xyeTlyenpiU1dKV205bWtINXRpZGNzSlZrSURJNUg2ZDhJdDB4U2I5bVJscXBiUQ?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 하루 23시간 거래 시대 열린다…한인 투자자들 주의할 점은 > 시애틀 뉴스/핫이슈 - SeattleN",
-      "source": "SeattleN",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42NzI3NHAxcmZicUJzWGtuWnNENGdLS1hua1BoRTFmMUFndmYtY2VUclJrNEZTUVBET0lDVDA3TTlWbkVfWTIyUHp3?oc=5"
+      "title": "미국 증시 악재에도 코스피·코스닥 상승 출발 - YTN",
+      "source": "YTN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YdG54eEx4cm50dGlMYmxSM09vX0s2VlNQYk95cmhDVER5YWZDOHZOVFBjTG9YTXI5YWhRTHpzbkJITDgwc2N4UnVmWVFYdHEzbDUwOHlaMGI0SU9SdWc?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 주식 하세요? 이제 GMC 앱을 켜세요 - 중앙일보",
-      "source": "중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mQW5QOFU0eTFhcXhHMDdXOXlrUWJNTVlKc3ctdXQ4bGZudnpMQWRLY2RwSmVaWGZ5VFdVWjU3anhyQWMxajRfbXpXRVhRTmwtWnNaNllR?oc=5"
+      "title": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나 - 더스쿠프",
+      "source": "더스쿠프",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rRmY2SmNIcjhRaVdGY3dqd0MzZFB6WmsxZ0J6SDd1VWpoeGJYa00ya2FNMkN5ZWlaNjVTVnFQU3BVbFBDN3Z2R0J4cUFGb21TaU9lOERiR3E0LTBUSTl2YXRJeG9aNk5Eb1FISVF3?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "‘미국 주식·채권’ 개인 투자 급증…“반기 최대” - KBS 뉴스",
-      "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Wd3ZxT0tGVnRJY3o5Wmc1SWNMVGE0M0NDNzVPRllBLXhnVnRHQnZ5N2hrei12Vm5wc0V0dmlmZUtYX1hnY2hOS2JpQ0lKRlhPVkRrTTRqUDdmeHc?oc=5"
+      "title": "월가, 美증시 23시간 거래에 일단 '회의적' 시각 - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yc09VWFlFNUxmOGRuckJocGwybk9TamJmWDBJWTJNOFY1UmVDQUdRc0dpc3F1TkQyVEN1bmVhY28xaldSQ2RtQm40MkZwcmNjdkFUcVpWQU1rVlXSAWBBVV95cUxPYjhrZTFXVHNfMk5RM1l4a0lWYTdma1FDdklEaC1WV0FFZ09xb2NWc0JzeXJ4RVRPdWxKVmF2cmlvYTJTbXNGMDJkWUpqakF0Y1lYMjIwWkxoMFBIcjktbGU?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "서학개미 낮에도 미국 주식 산다 - 매일일보",
-      "source": "매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kNUI4Zm01cXNLblNQRjJ2LVk3UGplNnhQbGtoTk9wLThVTVNlNXVFRVIzNUdxMzh0UnNHSUdnMlpFNXRvaHJlMWZObGhYVmxpQ25XMndlT1plUlp6c25qT2RYeVg?oc=5"
+      "title": "오늘부터 미국 주식 '24시간 거래'…서학개미 투자 환경 바뀐다 - 글로벌이코노믹",
+      "source": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUVdqZDJrRWl5TlJOUW5JMGM5RlpaN09jeUVjQkhjSEoyeFBGUzI1X0sxU2pCVmZtX1h2ZTFFSDg4clBwVTU0b3VCN3ZibnBhTmRaQ0dZZG5zbllPMHlRTm5HUEtpWldtWER6aG9lYUZJMWJENGpQTG9yYS02ZWVfczJGOFI?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
