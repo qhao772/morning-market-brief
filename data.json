@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-07T01:48:36Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.07 10:48 (한국시간)",
+  "updatedAtISO": "2026-12-07T11:19:03Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.07 20:19 (한국시간)",
   "us10y": 5.08,
   "us30y": 5.42,
   "fedFundsLow": 3.75,
   "fedFundsHigh": 4.0,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1314.56,
-  "usdJpy": 160.86,
-  "jpyKrw100": 817.2,
+  "usdKrw": 1311.93,
+  "usdJpy": 160.32,
+  "jpyKrw100": 818.32,
   "indices": {
     "kospi": {
-      "value": 5186.97,
-      "changePct": -1.04
+      "value": 5223.94,
+      "changePct": -0.34
     },
     "kosdaq": {
-      "value": 705.74,
-      "changePct": -0.8
+      "value": 707.27,
+      "changePct": -0.58
     },
     "sp500": {
       "value": 7297.07,
@@ -41,27 +41,27 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 악재에도 코스피·코스닥 상승 출발 - YTN",
-      "source": "YTN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YdG54eEx4cm50dGlMYmxSM09vX0s2VlNQYk95cmhDVER5YWZDOHZOVFBjTG9YTXI5YWhRTHpzbkJITDgwc2N4UnVmWVFYdHEzbDUwOHlaMGI0SU9SdWc?oc=5"
+      "title": "잠들지 않는 미국증시… 서학개미 종일 몰려 한국 변동성 커지나 - 문화일보",
+      "source": "문화일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yYXVLTXhVWktzYk1IMG5FMmN1WjRLR0pKclVFbW1NbnJZX1A3STBHOFpMcmhvWHNwRDM4RWdXY2stRm9XQ0U4T1AzUWtMQVJT?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나 - 더스쿠프",
-      "source": "더스쿠프",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rRmY2SmNIcjhRaVdGY3dqd0MzZFB6WmsxZ0J6SDd1VWpoeGJYa00ya2FNMkN5ZWlaNjVTVnFQU3BVbFBDN3Z2R0J4cUFGb21TaU9lOERiR3E0LTBUSTl2YXRJeG9aNk5Eb1FISVF3?oc=5"
+      "title": "미국 증시 하루 23시간 거래 시대 열린다…한인 투자자들 주의할 점은 > 시애틀 뉴스/핫이슈 - SeattleN",
+      "source": "SeattleN",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42NzI3NHAxcmZicUJzWGtuWnNENGdLS1hua1BoRTFmMUFndmYtY2VUclJrNEZTUVBET0lDVDA3TTlWbkVfWTIyUHp3?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "월가, 美증시 23시간 거래에 일단 '회의적' 시각 - 연합뉴스",
+      "title": "미국 증시, 하루 23시간 거래체계로 전환 - 뉴스1",
+      "source": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QWWhzbUVsbmF6QkNCM0daZE1HbmhuSTFTVzN0UGx2R3d1QUMwYU90a0ZTWThkMTRjRWhMWWVDc2xCRjRzcDNpd0drTQ?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스",
       "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yc09VWFlFNUxmOGRuckJocGwybk9TamJmWDBJWTJNOFY1UmVDQUdRc0dpc3F1TkQyVEN1bmVhY28xaldSQ2RtQm40MkZwcmNjdkFUcVpWQU1rVlXSAWBBVV95cUxPYjhrZTFXVHNfMk5RM1l4a0lWYTdma1FDdklEaC1WV0FFZ09xb2NWc0JzeXJ4RVRPdWxKVmF2cmlvYTJTbXNGMDJkWUpqakF0Y1lYMjIwWkxoMFBIcjktbGU?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "오늘부터 미국 주식 '24시간 거래'…서학개미 투자 환경 바뀐다 - 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUVdqZDJrRWl5TlJOUW5JMGM5RlpaN09jeUVjQkhjSEoyeFBGUzI1X0sxU2pCVmZtX1h2ZTFFSDg4clBwVTU0b3VCN3ZibnBhTmRaQ0dZZG5zbllPMHlRTm5HUEtpWldtWER6aG9lYUZJMWJENGpQTG9yYS02ZWVfczJGOFI?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGYlRxRVQ3ckdvN19fYjVyWlNmWFBKdFhxT2pJRWp6ZW0wYjdYOWdiWkNFQ0hDR21hQzdNQXp5MWppYnZWRy1HbkxHREExZllvNXZCT0RBWUdaejTSAWBBVV95cUxNdjltbEJmQk9KZUcxX1BVNTVkamp5VVp1R0xZOEQxX1NsNEVWdm1OSEpLSmNvTmp6OXRjZW1sdnNobHNvUkhtdHN5MUdSeUJvRERqakIxbUs2M0RaOU1wV2k?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
