@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-08T01:47:15Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.08 10:47 (한국시간)",
+  "updatedAtISO": "2026-12-08T13:03:01Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.08 22:03 (한국시간)",
   "us10y": 5.01,
   "us30y": 5.37,
   "fedFundsLow": 3.75,
   "fedFundsHigh": 4.0,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1313.81,
-  "usdJpy": 160.32,
-  "jpyKrw100": 819.5,
+  "usdKrw": 1319.16,
+  "usdJpy": 160.66,
+  "jpyKrw100": 821.11,
   "indices": {
     "kospi": {
-      "value": 5194.25,
-      "changePct": -0.57
+      "value": 5328.41,
+      "changePct": 2.0
     },
     "kosdaq": {
-      "value": 697.8,
-      "changePct": -1.34
+      "value": 729.53,
+      "changePct": 3.15
     },
     "sp500": {
       "value": 7222.54,
@@ -41,27 +41,27 @@
     },
     {
       "tag": "시장 뉴스",
+      "title": "미국 증시 야간거래 개막, 낮에도 미국 주식 직접 사고판다… - 내외뉴스통신",
+      "source": "내외뉴스통신",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoTUxVeExXUGhQLWZLQ3V0bldXYTZIdUZGN2FUU1VqWkY4Q05BRmRieUQ4bElpcmVKU3NFeU9tVGpIN2Jacm9KSEhrQU5CWFl2Nzdncmo1NEc2RzlfYlVzd3lXY0NBd1Z4U2hRbNIBcEFVX3lxTE5hRlJXanBpcktuRjZsZzB5UTVrcVRuYXkya1oySG9YVW0taU1IMXN1Z1QxbHpLMDZhcExkNzg3bGp2eHZsOW84OXg0Wnhqb0RvMEZFbHdQSHQxOVdhUGdnOGg5cGpjaWlzeWh2TlBFdmM?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "잠들지 않는 미국증시… 서학개미 종일 몰려 한국 변동성 커지나 - 문화일보",
       "source": "문화일보",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yYXVLTXhVWktzYk1IMG5FMmN1WjRLR0pKclVFbW1NbnJZX1A3STBHOFpMcmhvWHNwRDM4RWdXY2stRm9XQ0U4T1AzUWtMQVJT?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "[미국증시] 엔비디아 분기보고서·FOMC 한날…브로드컴 실적도 겹쳐 - 자본시장뉴스",
-      "source": "자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oeldoXzhIM3F0V281a2Jxa0N4Z0FuWGVEQnlaWjRKcXJ1N3VEY2VqZ1ZNdV9TblluX2ZzcVVYaEo2RUtHVG5ERVJuYjl5a2tVczQ2Qk04SzFmUlRxcVg1R3djRTAyZk0?oc=5"
+      "title": "\"23시간 열린다고 덥석 샀다간 큰코다친다\"…나스닥 야간 거래의 치명적 함정 - 파이낸셜뉴스",
+      "source": "파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UC1NcmljWGhJWEFteUJ0d0VOQ3o0VXVrUlJrMHRQeHdlR2pFV0NpSS1aMXBCS2gweEpodHVJNWZYZlQySU10eTg5Tnota0hmTXhZQlk2T21xdw?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 악재에도 코스피·코스닥 상승 출발 - YTN",
-      "source": "YTN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YdG54eEx4cm50dGlMYmxSM09vX0s2VlNQYk95cmhDVER5YWZDOHZOVFBjTG9YTXI5YWhRTHpzbkJITDgwc2N4UnVmWVFYdHEzbDUwOHlaMGI0SU9SdWc?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "미국증시 하락…테슬라 10% 급락, 엔비디아·SK하이닉스 동반 약세 - 톱스타뉴스",
-      "source": "톱스타뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9meDY5b01iQ2FvTU52aTRWOVVYeGk3dV9pMHluZlcxeDBQLXNiOF9GTDlnbkFwRmY3cGw1c2NLS0dxMEZvd09GTEI1bllncllRQTZSalVVajZvWGZmQkZNVjg0ZFZDajl4UHY0TjR5TlNDZw?oc=5"
+      "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGYlRxRVQ3ckdvN19fYjVyWlNmWFBKdFhxT2pJRWp6ZW0wYjdYOWdiWkNFQ0hDR21hQzdNQXp5MWppYnZWRy1HbkxHREExZllvNXZCT0RBWUdaejTSAWBBVV95cUxNdjltbEJmQk9KZUcxX1BVNTVkamp5VVp1R0xZOEQxX1NsNEVWdm1OSEpLSmNvTmp6OXRjZW1sdnNobHNvUkhtdHN5MUdSeUJvRERqakIxbUs2M0RaOU1wV2k?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
