@@ -1,35 +1,35 @@
 {
-  "updatedAtISO": "2026-12-08T13:03:01Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.08 22:03 (한국시간)",
+  "updatedAtISO": "2026-12-09T00:37:26Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.09 09:37 (한국시간)",
   "us10y": 5.01,
   "us30y": 5.37,
   "fedFundsLow": 3.75,
   "fedFundsHigh": 4.0,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1319.16,
-  "usdJpy": 160.66,
-  "jpyKrw100": 821.11,
+  "usdKrw": 1324.88,
+  "usdJpy": 160.85,
+  "jpyKrw100": 823.67,
   "indices": {
     "kospi": {
-      "value": 5328.41,
-      "changePct": 2.0
+      "value": 5272.51,
+      "changePct": -1.05
     },
     "kosdaq": {
-      "value": 729.53,
-      "changePct": 3.15
+      "value": 718.31,
+      "changePct": -1.54
     },
     "sp500": {
-      "value": 7222.54,
-      "changePct": -1.02
+      "value": 7257.08,
+      "changePct": 0.48
     },
     "nasdaq": {
-      "value": 23826.03,
-      "changePct": -1.49
+      "value": 24026.1,
+      "changePct": 0.84
     },
     "sox": {
-      "value": 8991.85,
-      "changePct": -3.96
+      "value": 8933.82,
+      "changePct": -0.65
     }
   },
   "issues": [
@@ -47,21 +47,21 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "잠들지 않는 미국증시… 서학개미 종일 몰려 한국 변동성 커지나 - 문화일보",
-      "source": "문화일보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yYXVLTXhVWktzYk1IMG5FMmN1WjRLR0pKclVFbW1NbnJZX1A3STBHOFpMcmhvWHNwRDM4RWdXY2stRm9XQ0U4T1AzUWtMQVJT?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
       "title": "\"23시간 열린다고 덥석 샀다간 큰코다친다\"…나스닥 야간 거래의 치명적 함정 - 파이낸셜뉴스",
       "source": "파이낸셜뉴스",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UC1NcmljWGhJWEFteUJ0d0VOQ3o0VXVrUlJrMHRQeHdlR2pFV0NpSS1aMXBCS2gweEpodHVJNWZYZlQySU10eTg5Tnota0hmTXhZQlk2T21xdw?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGYlRxRVQ3ckdvN19fYjVyWlNmWFBKdFhxT2pJRWp6ZW0wYjdYOWdiWkNFQ0hDR21hQzdNQXp5MWppYnZWRy1HbkxHREExZllvNXZCT0RBWUdaejTSAWBBVV95cUxNdjltbEJmQk9KZUcxX1BVNTVkamp5VVp1R0xZOEQxX1NsNEVWdm1OSEpLSmNvTmp6OXRjZW1sdnNobHNvUkhtdHN5MUdSeUJvRERqakIxbUs2M0RaOU1wV2k?oc=5"
+      "title": "미국 증시 하루 23시간 거래 시대 열린다…한인 투자자들 주의할 점은 > 시애틀 뉴스/핫이슈 - SeattleN",
+      "source": "SeattleN",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42NzI3NHAxcmZicUJzWGtuWnNENGdLS1hua1BoRTFmMUFndmYtY2VUclJrNEZTUVBET0lDVDA3TTlWbkVfWTIyUHp3?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "[미국증시] 반도체 약세에도 소프트웨어 강세…나스닥 0.84%↑ - 신아일보",
+      "source": "신아일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oRk5UYXhvaHo3Tk03bENvSzl2MXZwaWdPSW1aNkU0WG9mV3FNWGx4NkFGakpFS0pKYU45eWsycjRYcUZ2X2x6RENlZ1N2b3VtZ3R5c3NPLS0zd2JLQUVaeXM2aEN4TnphQWduZkplTDg?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
