@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-09T00:37:26Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.09 09:37 (한국시간)",
+  "updatedAtISO": "2026-12-09T12:35:02Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.09 21:35 (한국시간)",
   "us10y": 5.01,
   "us30y": 5.37,
   "fedFundsLow": 3.75,
   "fedFundsHigh": 4.0,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1324.88,
-  "usdJpy": 160.85,
-  "jpyKrw100": 823.67,
+  "usdKrw": 1320.48,
+  "usdJpy": 161.23,
+  "jpyKrw100": 818.99,
   "indices": {
     "kospi": {
-      "value": 5272.51,
-      "changePct": -1.05
+      "value": 5260.88,
+      "changePct": -1.27
     },
     "kosdaq": {
-      "value": 718.31,
-      "changePct": -1.54
+      "value": 724.63,
+      "changePct": -0.67
     },
     "sp500": {
       "value": 7257.08,
@@ -35,33 +35,33 @@
   "issues": [
     {
       "tag": "시장 뉴스",
+      "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 - BBC",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제 - 연합뉴스 한민족센터",
+      "source": "연합뉴스 한민족센터",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSMWlEUzV4R1lockRBeWp6UUZHSmhadTVZVnUtRjhSeFdwWWEzSm01a0pER0hsLTdzNXBBTWMzcVAzM2xQVTVEWVlIZlE0aWhBQlFocmVpTWxBUDN6dVEtUnFFZGlsVThDVUZpNGE3S3UzZmZz?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥 - 조선일보",
       "source": "조선일보",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3VuWl92aU02M1VCSjdtUlJMNGtkRi14Sm9SMjM0NjEzdnltRmpZT2lsa3hXeG9Mb2lhbzM2VGFiZk5reHNVeW9KU3B5SEs5R0R4bC1QSHhkY19FVGNWOUJ0WEZoWFhmaVY0b2I3b0xyeTlyenpiU1dKV205bWtINXRpZGNzSlZrSURJNUg2ZDhJdDB4U2I5bVJscXBiUQ?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 야간거래 개막, 낮에도 미국 주식 직접 사고판다… - 내외뉴스통신",
-      "source": "내외뉴스통신",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoTUxVeExXUGhQLWZLQ3V0bldXYTZIdUZGN2FUU1VqWkY4Q05BRmRieUQ4bElpcmVKU3NFeU9tVGpIN2Jacm9KSEhrQU5CWFl2Nzdncmo1NEc2RzlfYlVzd3lXY0NBd1Z4U2hRbNIBcEFVX3lxTE5hRlJXanBpcktuRjZsZzB5UTVrcVRuYXkya1oySG9YVW0taU1IMXN1Z1QxbHpLMDZhcExkNzg3bGp2eHZsOW84OXg0Wnhqb0RvMEZFbHdQSHQxOVdhUGdnOGg5cGpjaWlzeWh2TlBFdmM?oc=5"
+      "title": "[뉴스후] 미국 증시 '거의 24시간' 거래 논의, 아시아 투자자들에게 무엇이 달라지나 - 데일리연합",
+      "source": "데일리연합",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBERWRMM2FISTREMUd1a2JDMjdyam5LYTNudVIxUXRJLVVBUldfd3hLbTl6bFYyQnFmM1dCeHpDR1QxcGkzNmpRVUFhS2ZjTllIQ1dHZTd0OUZMWHM?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "\"23시간 열린다고 덥석 샀다간 큰코다친다\"…나스닥 야간 거래의 치명적 함정 - 파이낸셜뉴스",
-      "source": "파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UC1NcmljWGhJWEFteUJ0d0VOQ3o0VXVrUlJrMHRQeHdlR2pFV0NpSS1aMXBCS2gweEpodHVJNWZYZlQySU10eTg5Tnota0hmTXhZQlk2T21xdw?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "미국 증시 하루 23시간 거래 시대 열린다…한인 투자자들 주의할 점은 > 시애틀 뉴스/핫이슈 - SeattleN",
-      "source": "SeattleN",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42NzI3NHAxcmZicUJzWGtuWnNENGdLS1hua1BoRTFmMUFndmYtY2VUclJrNEZTUVBET0lDVDA3TTlWbkVfWTIyUHp3?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[미국증시] 반도체 약세에도 소프트웨어 강세…나스닥 0.84%↑ - 신아일보",
-      "source": "신아일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oRk5UYXhvaHo3Tk03bENvSzl2MXZwaWdPSW1aNkU0WG9mV3FNWGx4NkFGakpFS0pKYU45eWsycjRYcUZ2X2x6RENlZ1N2b3VtZ3R5c3NPLS0zd2JLQUVaeXM2aEN4TnphQWduZkplTDg?oc=5"
+      "title": "[서울데이터랩] 미국 증시, 기술주 강세에 상승 마감…나스닥 0.84%·다우 0.63% - 서울신문",
+      "source": "서울신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vRzJvblU0c0FwRExoREZEMlNISlpCRm9KWlRVRGd0bXIzVVkyS2NmbThtWUFqRjNra0I4NFh4YXU1eHFlVTJFal9mRlhOQ2xKai1CT0VXMUNvVVpWQXk1ZUJickl3Sm9OU3NQQTQxYw?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
