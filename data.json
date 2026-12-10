@@ -1,35 +1,35 @@
 {
-  "updatedAtISO": "2026-12-09T12:35:02Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.09 21:35 (한국시간)",
+  "updatedAtISO": "2026-12-10T04:01:29Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.10 13:01 (한국시간)",
   "us10y": 5.01,
-  "us30y": 5.37,
+  "us30y": 5.38,
   "fedFundsLow": 3.75,
   "fedFundsHigh": 4.0,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1320.48,
-  "usdJpy": 161.23,
-  "jpyKrw100": 818.99,
+  "usdKrw": 1318.72,
+  "usdJpy": 161.1,
+  "jpyKrw100": 818.58,
   "indices": {
     "kospi": {
-      "value": 5260.88,
-      "changePct": -1.27
+      "value": 5379.46,
+      "changePct": 2.25
     },
     "kosdaq": {
-      "value": 724.63,
-      "changePct": -0.67
+      "value": 732.82,
+      "changePct": 1.13
     },
     "sp500": {
-      "value": 7257.08,
-      "changePct": 0.48
+      "value": 7258.07,
+      "changePct": 0.01
     },
     "nasdaq": {
-      "value": 24026.1,
-      "changePct": 0.84
+      "value": 24063.38,
+      "changePct": 0.15
     },
     "sox": {
-      "value": 8933.82,
-      "changePct": -0.65
+      "value": 9228.15,
+      "changePct": 3.29
     }
   },
   "issues": [
@@ -41,9 +41,15 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제 - 연합뉴스 한민족센터",
-      "source": "연합뉴스 한민족센터",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSMWlEUzV4R1lockRBeWp6UUZHSmhadTVZVnUtRjhSeFdwWWEzSm01a0pER0hsLTdzNXBBTWMzcVAzM2xQVTVEWVlIZlE0aWhBQlFocmVpTWxBUDN6dVEtUnFFZGlsVThDVUZpNGE3S3UzZmZz?oc=5"
+      "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승 - 서울신문",
+      "source": "서울신문",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NS0dDbm83OGtzWWFYbE9ZTzFUaUx6RTZzc0hXbGk2QUx1UElBSnlQNVZvVzhIbXBaMENhXzE2UHFWcUltUmxvZHJfQjR3UHRLWXliTHhCZ3NWTUdyckVjNXhUcjVSaHp4djV3UDZsb3VISWF5Qmd4dXQ0QVNJUQ?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "하나증권 \"美증시 23시간 거래 도입, 유동성 분산 제한적\" - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DNW5jMnM3UU1GbXRkUkhfb2RNcWt5cmlFS1hVZFhUamlFWkphUmpKcmg0ZmJqNDVVQzVrRm9EVk9CQzk5WVhGV0tQTmJkMkRBZ0JKb3hidEZ0VzTSAWBBVV95cUxQMEh2WG9fU1NyT3VrM012UXI5NVN2UFFXTDNKc1g5YmNiclhzZFpJcmQxdDVyaFB3SUJGOTRRbHhTMkNwS19Cd0ZEeDlIOUFENG1BMFdiTU92bHZTUHk5dE8?oc=5"
     },
     {
       "tag": "시장 뉴스",
@@ -53,15 +59,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "[뉴스후] 미국 증시 '거의 24시간' 거래 논의, 아시아 투자자들에게 무엇이 달라지나 - 데일리연합",
-      "source": "데일리연합",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBERWRMM2FISTREMUd1a2JDMjdyam5LYTNudVIxUXRJLVVBUldfd3hLbTl6bFYyQnFmM1dCeHpDR1QxcGkzNmpRVUFhS2ZjTllIQ1dHZTd0OUZMWHM?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[서울데이터랩] 미국 증시, 기술주 강세에 상승 마감…나스닥 0.84%·다우 0.63% - 서울신문",
-      "source": "서울신문",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vRzJvblU0c0FwRExoREZEMlNISlpCRm9KWlRVRGd0bXIzVVkyS2NmbThtWUFqRjNra0I4NFh4YXU1eHFlVTJFal9mRlhOQ2xKai1CT0VXMUNvVVpWQXk1ZUJickl3Sm9OU3NQQTQxYw?oc=5"
+      "title": "하나증권 “미국 증시 하루 23시간 거래…온체인 시장과 야간 거래 경쟁 본격화” - 팝콘뉴스",
+      "source": "팝콘뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1peUx2YUJCcGpTWjJLbHJvOHdIcTF6Wnk4b0NvM1pNRjN3elRuTXFLckhVSTR5T0ZjY1U1a2VDbkRWS1lLMm5DRFpXTHRPUG03UldKeDBEMlNFUEZyRDY5ZmpSa182LVRtY1FocFBn0gFyQVVfeXFMTnA5V0diRE9pUmxoYU5pdFFCX21FV3dabjcxUW1oeWNCQmpGOEJkemZVTlB1U1d0WDlLOU9XLUc1YUo3QXRscFU3aHVyNk9PY2JzY0tDSHlKLUR3ZEd4RGNEbnN5QVZhSzc5VHhvWGdTTXlB?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
