@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-11T10:51:08Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.11 19:51 (한국시간)",
-  "us10y": 4.92,
-  "us30y": 5.31,
-  "fedFundsLow": 3.75,
-  "fedFundsHigh": 4.0,
+  "updatedAtISO": "2026-12-12T04:03:50Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.12 13:03 (한국시간)",
+  "us10y": 4.93,
+  "us30y": 5.3,
+  "fedFundsLow": 4.0,
+  "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1324.19,
-  "usdJpy": 161.2,
-  "jpyKrw100": 821.44,
+  "usdKrw": 1323.7,
+  "usdJpy": 161.37,
+  "jpyKrw100": 820.29,
   "indices": {
     "kospi": {
       "value": 5064.32,
@@ -20,16 +20,16 @@
       "changePct": -3.53
     },
     "sp500": {
-      "value": 7046.57,
-      "changePct": -2.91
+      "value": 7066.17,
+      "changePct": 0.28
     },
     "nasdaq": {
-      "value": 23334.34,
-      "changePct": -3.03
+      "value": 23587.96,
+      "changePct": 1.09
     },
     "sox": {
-      "value": 8794.94,
-      "changePct": -4.69
+      "value": 9167.84,
+      "changePct": 4.24
     }
   },
   "issues": [
@@ -41,27 +41,27 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 폭락 여파…日 닛케이 3.76% 급락 - 뉴스웍스",
-      "source": "뉴스웍스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBITlBxUm1IeEFlOFU1aExFTUM0MzUxSEdYQkl0QjR5MmJHLWRrTWN2NDNvR0ZJeVhlQ1g4bWJ4eEV5ZUUyM1NYVENHYWc1Wlh4dWhJcU9TQXRlaldqelA5WWotRU9sQUdWR2l5YjI1SdIBc0FVX3lxTFB0dHdYVmUyWFFtYVpyWlF6bzZHRk9xeFFGdGctTEYtaXFyajg0dmdOem1iY0hTOTFsVnZ2eXBsdzhHVG1RQ0VyR0ZjdUxiMmNaTEUtZEJXZV8xOWdqWHF3VVJHcWVGRmxIVVU0NmdtUEl3NHc?oc=5"
+      "title": "美 증시 야간거래 첫 주 53조원…반도체 ETF에 집중 - 조선일보",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaXVlRkxSU29yTS13Z1R6Qm5UWlgwUTVRWVFyVHhWTzl4c1Z3ZWRWc1RhTm9FZlU2U2k2ZWlWYkZ1cXVHMnl0bUhsNnVCb3JiY1JVSEpBengyT012amY5TVkyYUppSU00eHFNOHN4aFVFcXo2Wkh0THFNSEVXYmhFZmFWbkphalp3STM3S01B?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 3% 안팎 하락에 코스피 4% 이상 급락 '외국인-기관 쌍매도' - 베이비타임즈",
-      "source": "베이비타임즈",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OczVxdWhtVkdPckFrc1pjMm0zd2lQSG1VNFM1aVRUOG9WQjRINklvZG11dUtvYjdRdHRkbk5mNTdQMmZfMEdRTVFKYlpjU2R6LTU4T3FzR1IzbjFhQzdnb1NFNnFnM2Rqd1lOYQ?oc=5"
+      "title": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단 - 네이버페이 머니스토리",
+      "source": "네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tM0tzV3pRWTBQN1FWQnVrNlNhajdMdmZLblNxazQzaUdwWTRGWUdyNzhlWVBWZTlucUNwQVctMW5EVkx3T29odUJYQTNiOGkyMjkzY3A3eF8?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "[GAM] 월가가 본 미국 증시 '검은 목요일'...11인의 진단 - 뉴스핌",
-      "source": "뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81dF9CS0IwS2xXU2c5eWxmUnlHRkV6eDhfY0hoZDBJUnRldzNxSHRRaE9QellBTEhfNUVkczZ2WjFEWW4tSWJGZlFFMVVfRHIzdG1yeGoyRHRIX01F?oc=5"
+      "title": "서학개미, 3배 ETF '속슬' 6.7천억 넣었는데‥주가는 33% 급락 - MBC 뉴스",
+      "source": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zTDNyZlN6SEt4OFdyUTBsMjZzN2I0M2REX2Z2TGdTWGZPMGFGRDhobjRYQlkxd25UTC05WTlETUFYMXJobXNwZ0ZiZU5YNWRvYUxWcEx2VGM4YkpFUlRzZ2duZGt6dXhsNUIyM29LQy1MaWVoQ0HSAXZBVV95cUxQOWxlRldiWkNCa3lTU3dtQ1N6SkxXYzFUVFY0R2tLUS1WU1ZuVGxRal90RHI2dlozRlQzUHhueUhlN1U1cllIUklzVDFkZi1LWEdhaUI3QWNzLWJaNmZWaGdTUkN3VWdJWnFiaDV2SDI5aklLQ253?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "'자금난 우려' 미국 증시 급락에…국내 증시도 '출렁' 5천100선 위협 - news.sbs.co.kr",
-      "source": "news.sbs.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlJ1ZHVOTHQ2QXVIX3dyUC0tTHhnWmFBR184SEpnejJ3VzFiRGszcW5BUXI2aDhPWHhrUThGMjBNRkNqeVE2dnZEQ1c0Q2FXei1sVmZpeWQ0bU1pZThxTkZITXVzUHZNTWlhZHlzUkZHX1F6TlZpclZ3dWdVQmJvYV9sMjlRZw?oc=5"
+      "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제 - 연합뉴스TV",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
