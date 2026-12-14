@@ -1,67 +1,67 @@
 {
-  "updatedAtISO": "2026-12-14T01:42:09Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.14 10:42 (한국시간)",
+  "updatedAtISO": "2026-12-14T17:11:37Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.15 02:11 (한국시간)",
   "us10y": 4.93,
   "us30y": 5.3,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1318.94,
-  "usdJpy": 161.48,
-  "jpyKrw100": 816.76,
+  "usdKrw": 1324.2,
+  "usdJpy": 161.8,
+  "jpyKrw100": 818.43,
   "indices": {
     "kospi": {
-      "value": 5186.65,
-      "changePct": 2.42
+      "value": 5131.24,
+      "changePct": 1.32
     },
     "kosdaq": {
-      "value": 733.29,
-      "changePct": 3.59
+      "value": 734.17,
+      "changePct": 3.71
     },
     "sp500": {
-      "value": 7066.17,
-      "changePct": 0.28
+      "value": 7038.95,
+      "changePct": -0.39
     },
     "nasdaq": {
-      "value": 23587.96,
-      "changePct": 1.09
+      "value": 23533.15,
+      "changePct": -0.23
     },
     "sox": {
-      "value": 9167.84,
-      "changePct": 4.24
+      "value": 9075.73,
+      "changePct": -1.0
     }
   },
   "issues": [
     {
       "tag": "시장 뉴스",
+      "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜? - 매일경제 마켓",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "악재 해소에도 반등 못한 미국 증시…연말 산타랠리 기대감 약화 - 전남일보|진일보",
+      "source": "전남일보|진일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DSFZFTm83XzNUWGJVNU8wcWVxekt3NXhFanFtSzZFeGs5clRuX3FvQ0t4aXpKTFhuZGtpVEdnU2FZdTJMWFhWWC0yb2R3WDIxdlg0aWpBa045Z0piSVJueUVGelpFTnJOd0R5VzBsVQ?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "[미국 특징주] 전쟁·유가·AI '삼중 충격'…2026년 증시 승자는 '유연한 예측가' - 뉴스핌",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MLWJjTl9SRERnbEVfaHJqMlg5TGdtUWQxQUtkMmxZeXZDMW5HSjFaWnVRdTIwVk1VN0JsaDRqY3I3cGRTdTkzSnc3ekpkS2ZzYmVjLTJIVmxVeE9n?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "'주식 괜히 팔았나'…개미들 귀 번쩍 뜨일 '파격 전망' 떴다 - 한국경제",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90M2JTSHYxa0R1UjBTN3k5bGRNWldUNEFLM2xpRmhoenBLSlFUVEpCa0h3TXk1V2x3M0huZzNuUmp6WU10cHpOUVN0czJpV1RXbWEzUkZPZ1AxUQ?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 - BBC",
       "source": "BBC",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "“아직 덜 떨어졌다”…30년 데이터로 살펴본 미국 증시의 바닥｜Global Money Club - 중앙일보",
-      "source": "중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQM2t5bExzQmFXR3A1LVA0bTNOSEs0UTFKdGstT0JZYTJQUTlYanAxT2QzcWdQTzByLVFzclBZenZuSmhDWmZ6bW9IWk1rZmhTYmY2d1NNZU1Oa00?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "코스피, 반등 출발해 5100선 회복…장 초반 2%대 ‘쑥’ - 매일경제 마켓",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWUFpkanBZc0hBajdSNE5ZTkE2dWZrRlVSMVdsSHlNdFhWbWRKSzBRUHFNb09GX0I3SVpqZTBqOHZud2ttV3dSZWpkeVZERy15Znc?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[뉴욕은 지금] 강달러의 두 엔진이 충돌한다 - KB Think",
-      "source": "KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tN3dXamhLT0xNZkdxZG9odUctcExJeWY5b0sxU01pc19sYmhxZldvYzI3amFyb3AwX1RPMzFITXVLdEhOM01uMW1EWHIyQ2EwN3Z5RGN6UGFkZEdFSFBLb3RSSkZ1ZTl1Zy1wWmhnZWVuUQ?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "AI 투자 회복 땐 2027년 유럽 증시, 미국 증시에 뒤처질 가능성 - Investing.com 한국어",
-      "source": "Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94LV9EbU5tUjNkNnhkSEFaQm1wa0tBU01nWnE2SFhsRmlUY0lGbDVPdlRrZXJzcFRWQ01HTnZ2aER4ZmRURmd0ODM5RkQ3QVdpUUo5NjFCOTBEbkw0cnh1VXMwSkptQ1ZnN0NWTm1NaFc?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
