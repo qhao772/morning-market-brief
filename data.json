@@ -1,38 +1,56 @@
 {
-  "updatedAtISO": "2026-12-14T17:11:37Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.15 02:11 (한국시간)",
-  "us10y": 4.93,
-  "us30y": 5.3,
+  "updatedAtISO": "2026-12-15T13:49:44Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.15 22:49 (한국시간)",
+  "us10y": 4.88,
+  "us30y": 5.26,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1324.2,
-  "usdJpy": 161.8,
-  "jpyKrw100": 818.43,
+  "usdKrw": 1341.84,
+  "usdJpy": 162.05,
+  "jpyKrw100": 828.06,
   "indices": {
     "kospi": {
-      "value": 5131.24,
-      "changePct": 1.32
+      "value": 5010.04,
+      "changePct": -2.36
     },
     "kosdaq": {
-      "value": 734.17,
-      "changePct": 3.71
+      "value": 740.52,
+      "changePct": 0.86
     },
     "sp500": {
-      "value": 7038.95,
-      "changePct": -0.39
+      "value": 6984.58,
+      "changePct": -1.16
     },
     "nasdaq": {
-      "value": 23533.15,
-      "changePct": -0.23
+      "value": 23308.75,
+      "changePct": -1.18
     },
     "sox": {
-      "value": 9075.73,
-      "changePct": -1.0
+      "value": 8886.08,
+      "changePct": -3.07
     }
   },
   "issues": [
+    {
+      "tag": "시장 뉴스",
+      "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로 - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] - 머니투데이",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpLWE0Z0RrRFduSG5vWnZXaGZzVDQ2UWVMNUVUNVJkQ2FSbU1fTkFEV2RMV2d2RDFHMjAya3VjZ3dkSGJsVUM4dU9qdk42TzJ5SkluSkNZSDBEeUlEbzNfakRjekt2Vm9P0gFuQVVfeXFMTlAzREN4OC1TU0NCUmtQanllSjRicmMzWVNnS0pwSzZUOWF5X0ZqM2VSa19nY2NxM3JnZEJYOWlGeDBXa2tTdFg1UkdmM1B6YUM4NWdDMzJITlBrTjcyVHZROVlPQjlFVUpIWWhSM1E?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "12월 15일(화) 오전 브리핑(미국 증시) - 데일리바이트",
+      "source": "데일리바이트",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaDlKLW1ZTDJrc2lwUEVtMlIyR2lCN01RUk5MSUVlVDFUSDRaUDBTLVRPSUVPbm1ld3JVbDNkajhoUXpTVUVueXVEVGhjOEFZdFNTVjBUcC1HbG9Sdk1SNXhvWHg4ay1rUXhNRmZmUnJvM3duODliemxNVmlSaDJrS3ln?oc=5"
+    },
     {
       "tag": "시장 뉴스",
       "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜? - 매일경제 마켓",
@@ -41,27 +59,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "악재 해소에도 반등 못한 미국 증시…연말 산타랠리 기대감 약화 - 전남일보|진일보",
-      "source": "전남일보|진일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DSFZFTm83XzNUWGJVNU8wcWVxekt3NXhFanFtSzZFeGs5clRuX3FvQ0t4aXpKTFhuZGtpVEdnU2FZdTJMWFhWWC0yb2R3WDIxdlg0aWpBa045Z0piSVJueUVGelpFTnJOd0R5VzBsVQ?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[미국 특징주] 전쟁·유가·AI '삼중 충격'…2026년 증시 승자는 '유연한 예측가' - 뉴스핌",
-      "source": "뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MLWJjTl9SRERnbEVfaHJqMlg5TGdtUWQxQUtkMmxZeXZDMW5HSjFaWnVRdTIwVk1VN0JsaDRqY3I3cGRTdTkzSnc3ekpkS2ZzYmVjLTJIVmxVeE9n?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "'주식 괜히 팔았나'…개미들 귀 번쩍 뜨일 '파격 전망' 떴다 - 한국경제",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90M2JTSHYxa0R1UjBTN3k5bGRNWldUNEFLM2xpRmhoenBLSlFUVEpCa0h3TXk1V2x3M0huZzNuUmp6WU10cHpOUVN0czJpV1RXbWEzUkZPZ1AxUQ?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 - BBC",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5"
+      "title": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락 - 조선일보",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUVE4NHNvNDdzSXo5S0F3R0xqalVTS3RfTmp0ekNQODAxNkV0cTctTk9TSU1LS3FxRVo5eGFPcWFScmxBaV9tOTIxWjlmVjJGN25DbW1GVGZTanpfbFcwS1B1QmhXVERVM1h6OTRuWkx2VWxxempQdHgyTzdHNVZRV3hzZlpGbjVq?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
