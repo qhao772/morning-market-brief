@@ -1,38 +1,56 @@
 {
-  "updatedAtISO": "2026-12-15T13:49:44Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.15 22:49 (한국시간)",
-  "us10y": 4.88,
-  "us30y": 5.26,
+  "updatedAtISO": "2026-12-16T06:56:22Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.16 15:56 (한국시간)",
+  "us10y": 4.86,
+  "us30y": 5.24,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1341.84,
-  "usdJpy": 162.05,
-  "jpyKrw100": 828.06,
+  "usdKrw": 1349.38,
+  "usdJpy": 162.03,
+  "jpyKrw100": 832.79,
   "indices": {
     "kospi": {
-      "value": 5010.04,
-      "changePct": -2.36
+      "value": 5039.69,
+      "changePct": 0.59
     },
     "kosdaq": {
-      "value": 740.52,
-      "changePct": 0.86
+      "value": 732.52,
+      "changePct": -1.08
     },
     "sp500": {
-      "value": 6984.58,
-      "changePct": -1.16
+      "value": 6893.46,
+      "changePct": -1.3
     },
     "nasdaq": {
-      "value": 23308.75,
-      "changePct": -1.18
+      "value": 23106.43,
+      "changePct": -0.87
     },
     "sox": {
-      "value": 8886.08,
-      "changePct": -3.07
+      "value": 8840.19,
+      "changePct": -0.52
     }
   },
   "issues": [
+    {
+      "tag": "시장 뉴스",
+      "title": "미국 증시 하락에 코스피 5000선 무너지나 '장중 복원력에 기대도' - 베이비타임즈",
+      "source": "베이비타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ZXZIUGgzbzRRYWhXTEd2ZGlpYzlmMkdzN01za1JBV0RGZWJPZGFBMWowVS11UWhZY3M4OXN3SkQ3VmpjS0tHczZoVWhpQV9HNFpWR1U2Wi1Kb19mYmZhTndXQmMzMGprY254aA?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "12월 16일(수) 오전 브리핑(미국 증시) - 데일리바이트",
+      "source": "데일리바이트",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNamc4dUNzX1JidE5tQWlJYmFoSWxzaDVGd1A2YURFMXVPUU9zZUdoczMzQ2VWSWNRVndHWVhKOUNWWGpIRlBXRlVhY0p2ZkFBRDVyUzRfekNYdzJNYmxFMW1FTDFBWW9la3VXOUkwVjZDYzdEc2E2UXJwd1h6R01mdVpR?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "AI 투자심리에 찬물 끼얹은 엔스케일 쇼크 - 네이버페이 머니스토리",
+      "source": "네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EXzdLMHYzNWw1dmd2MFVwUHVxY21XNmhmazhza0YzcDZhS05MNVBST2ZqZlpqVjF0R3VVa3JLZUNTdVh3SXpuNlVzVXlwQk4zeEE?oc=5"
+    },
     {
       "tag": "시장 뉴스",
       "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로 - 연합뉴스",
@@ -41,27 +59,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는] - 머니투데이",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpLWE0Z0RrRFduSG5vWnZXaGZzVDQ2UWVMNUVUNVJkQ2FSbU1fTkFEV2RMV2d2RDFHMjAya3VjZ3dkSGJsVUM4dU9qdk42TzJ5SkluSkNZSDBEeUlEbzNfakRjekt2Vm9P0gFuQVVfeXFMTlAzREN4OC1TU0NCUmtQanllSjRicmMzWVNnS0pwSzZUOWF5X0ZqM2VSa19nY2NxM3JnZEJYOWlGeDBXa2tTdFg1UkdmM1B6YUM4NWdDMzJITlBrTjcyVHZROVlPQjlFVUpIWWhSM1E?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "12월 15일(화) 오전 브리핑(미국 증시) - 데일리바이트",
-      "source": "데일리바이트",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaDlKLW1ZTDJrc2lwUEVtMlIyR2lCN01RUk5MSUVlVDFUSDRaUDBTLVRPSUVPbm1ld3JVbDNkajhoUXpTVUVueXVEVGhjOEFZdFNTVjBUcC1HbG9Sdk1SNXhvWHg4ay1rUXhNRmZmUnJvM3duODliemxNVmlSaDJrS3ln?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜? - 매일경제 마켓",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락 - 조선일보",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUVE4NHNvNDdzSXo5S0F3R0xqalVTS3RfTmp0ekNQODAxNkV0cTctTk9TSU1LS3FxRVo5eGFPcWFScmxBaV9tOTIxWjlmVjJGN25DbW1GVGZTanpfbFcwS1B1QmhXVERVM1h6OTRuWkx2VWxxempQdHgyTzdHNVZRV3hzZlpGbjVq?oc=5"
+      "title": "[글로벌 특징주] 글로벌 증시 랠리에도 월가 자금은 여전히 '미국 우선' - 뉴스핌",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNWFRFU0lhUWlTV21mYnRKZDR6OWF3UTY5ZWdfaFd6UjlBd3ZYZk1tM1g5MFpRYk9vMU5Va0wwMVNCOGtQM2hNUGhSQmJKWE11SS1GbXFobDVfcjdx?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
