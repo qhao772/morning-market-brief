@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-16T17:53:04Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.17 02:53 (한국시간)",
-  "us10y": 4.86,
+  "updatedAtISO": "2026-12-16T23:56:17Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.17 08:56 (한국시간)",
+  "us10y": 4.84,
   "us30y": 5.24,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1356.89,
-  "usdJpy": 162.25,
-  "jpyKrw100": 836.27,
+  "usdKrw": 1354.48,
+  "usdJpy": 162.15,
+  "jpyKrw100": 835.35,
   "indices": {
     "kospi": {
       "value": 5039.69,
@@ -20,16 +20,16 @@
       "changePct": -1.08
     },
     "sp500": {
-      "value": 6945.41,
-      "changePct": 0.75
+      "value": 6974.08,
+      "changePct": 1.17
     },
     "nasdaq": {
-      "value": 23300.16,
-      "changePct": 0.84
+      "value": 23448.5,
+      "changePct": 1.48
     },
     "sox": {
-      "value": 9194.06,
-      "changePct": 4.0
+      "value": 9369.93,
+      "changePct": 5.99
     }
   },
   "issues": [
@@ -41,27 +41,27 @@
     },
     {
       "tag": "시장 뉴스",
+      "title": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감 - www.twig24.com",
+      "source": "www.twig24.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fT1JVTGVadllCLWpKV29uWmVJcVBCaXI5cEgydTB2anlzM25xWmtuR0FfY3V0UEF6WmRwWlRUcVByTHhiWFJsVnBXdUZfWjdkYXRGN2g4NHZwSUlLaVlGYnF4Zw?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "글로벌 증시 강세에도 투자자들은 여전히 미국 주식 선호 - IDNFinancials",
       "source": "IDNFinancials",
       "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOd1E0ajdoMXNoMmlwYnpULW5mV1FMLUlEcXhDM2hmaU1KYm9Wd1dfbzQwOXVCVHZ1Q2ctVjQ2S0FWUlZ6QlJidHloZTdnX2xiSU1LYlI3ZHRQQVk0YXliLWpmdWJVaUVrWEs4eTViRHF6c1VWVWM0eFBabGlBX3FlVFdodk1LY1ZZd053d3RMZlFvUXFzTzl1QXFKSGFyTExqTS11TmJ6S0M2QVVLZzNnb0JHWEJXYmdDTTFFOXdJTW5FcmVEaFAxdU1hdnRVX01feFM5NFp5ZDRGWGM4NG00Rk9zRGhiQ0xUMGxHXzZiSmtGX3NEcHp1eTNLQkV3SFZCTDRyQXF1UWQ1bGx1dS1FNHY4X0QxNklhdW9LQkRPUjNjX1BxQTNmandOc2hDWmxxWmc0OVV5cE8tdTZwMHd0QjJNRzBTM2xya1BJckF4VHVFVjd2TDF1cFRRWG9RMGlSNFJtNVJSdE1oeTRBcXFXV1RSSFI?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 하락에 코스피 5000선 무너지나 '장중 복원력에 기대도' - 베이비타임즈",
-      "source": "베이비타임즈",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ZXZIUGgzbzRRYWhXTEd2ZGlpYzlmMkdzN01za1JBV0RGZWJPZGFBMWowVS11UWhZY3M4OXN3SkQ3VmpjS0tHczZoVWhpQV9HNFpWR1U2Wi1Kb19mYmZhTndXQmMzMGprY254aA?oc=5"
+      "title": "[3분증시] 뉴욕증시, AI 반도체주 강세에 일제히 상승 - 연합뉴스 한민족센터",
+      "source": "연합뉴스 한민족센터",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4TlZsVDJSdW1YOVdTZ3hhaW05YngtR3o0SUk3ZUtlTDRaWXpiLVVKd1ZZMm9zd3k0WG51c2pCU0pIUkFOZkRDbGxESkdrSlVlbzNrTXkxSVNUUlZqeENNZ29hSndVNGF5RjBBdk1kYW9kaGhF?oc=5"
     },
     {
       "tag": "시장 뉴스",
       "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜? - 매일경제 마켓",
       "source": "매일경제 마켓",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "미국증시 선물 나스닥 0.8% 반등…급락 뒤 상승세 이어질까, 이유는? - 톱스타뉴스",
-      "source": "톱스타뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Eem5yRWVYRHlyUzZXaWxBUVpCN2pnUlVDenRwWFNFaDU1d3BRdmhQWlpObEM1QnY3emtsem5xZ2dHM1RuVmxoTV9idzJ2Q3U1ZndfSGVXd25CUHprNHZfaXNPZnRmWHA2dFpCaHNpaTNkZw?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
