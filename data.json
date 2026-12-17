@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-17T18:17:53Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.18 03:17 (한국시간)",
-  "us10y": 4.84,
-  "us30y": 5.24,
+  "updatedAtISO": "2026-12-17T22:43:45Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.18 07:43 (한국시간)",
+  "us10y": 4.9,
+  "us30y": 5.3,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1341.67,
-  "usdJpy": 161.56,
-  "jpyKrw100": 830.46,
+  "usdKrw": 1339.85,
+  "usdJpy": 161.47,
+  "jpyKrw100": 829.77,
   "indices": {
     "kospi": {
       "value": 5153.66,
@@ -20,16 +20,16 @@
       "changePct": 1.49
     },
     "sp500": {
-      "value": 7180.99,
-      "changePct": 2.97
+      "value": 7196.6,
+      "changePct": 3.19
     },
     "nasdaq": {
-      "value": 24358.77,
-      "changePct": 3.88
+      "value": 24420.18,
+      "changePct": 4.14
     },
     "sox": {
-      "value": 10070.92,
-      "changePct": 7.48
+      "value": 10180.03,
+      "changePct": 8.65
     }
   },
   "issues": [
@@ -47,21 +47,21 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국증시 장초반 나스닥 2% 급등…엔비디아 7% 상승, AI 반도체주 주도 - 톱스타뉴스",
+      "title": "미국증시 나스닥 4.14% 급등…엔비디아 규제 우려 완화, AI주 반등 - 톱스타뉴스",
       "source": "톱스타뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10YmxfRWtGOV9VQndubGFGWFZ4cWVEeTExX3pha0RoOVgxMXdkZnpUem9JaGljNDJwS1REOFk4NHMxMlZEYmhmWnpXZzcxdGtDLUVwVldJR0pRT0lxQUxYQm1nZmhsTF9fRmxpSF8tUVpsdw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kSXQ2RWJmcTdqZEkzRlY5ejdGRzJHRWFocEpUVVkyTkc4R2l4Mm9rSFdkWUxraVFxNWNaaUF6NmY1QlZtMVlQZmFXM0tYTWMxTkpXTm44eHNyNnJlUVhMMnhqLVNDR3U5a2hpMkE2YkpJQQ?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "달러인덱스 DXY 강세 비트코인 미국 증시 반등 언제 시작될까? - 네이버 프리미엄콘텐츠",
-      "source": "네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04MjBaWGtBSjRxUWJZQndxR3o3aDhkRi12RGNnZzhzS2pPcWd2WjdEcFdvWjY4QlZQekx6N0YtRm1ybkhqMS1fS002MzlEOHVnVXhDcFZudjRkVjVMd0pCWVZZZ0lDX2lTWTd4ZG1jT2NPX1B2T1BZ?oc=5"
+      "title": "뉴욕 증시 급등했지만...'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운] - 한국경제",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11cGpNWXV3eWZtRWVQamVPME1hWW9nbVVCNWNFMWl6VE9xRDdfYWxDYmJTdGNCMXFEa2dWbzZpdkFRZjJUc3dCMENWYjhYVXVCVGo2UFl3T0J6UQ?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜? - 매일경제 마켓",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5"
+      "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 - BBC",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
