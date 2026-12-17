@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-16T23:56:17Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.17 08:56 (한국시간)",
+  "updatedAtISO": "2026-12-17T05:37:59Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.17 14:37 (한국시간)",
   "us10y": 4.84,
   "us30y": 5.24,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1354.48,
-  "usdJpy": 162.15,
-  "jpyKrw100": 835.35,
+  "usdKrw": 1347.68,
+  "usdJpy": 162.1,
+  "jpyKrw100": 831.4,
   "indices": {
     "kospi": {
-      "value": 5039.69,
-      "changePct": 0.59
+      "value": 5128.24,
+      "changePct": 1.76
     },
     "kosdaq": {
-      "value": 732.52,
-      "changePct": -1.08
+      "value": 738.03,
+      "changePct": 0.75
     },
     "sp500": {
       "value": 6974.08,
@@ -35,27 +35,27 @@
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로 - 연합뉴스",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감 - www.twig24.com",
-      "source": "www.twig24.com",
+      "title": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감 - TWIG",
+      "source": "TWIG",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fT1JVTGVadllCLWpKV29uWmVJcVBCaXI5cEgydTB2anlzM25xWmtuR0FfY3V0UEF6WmRwWlRUcVByTHhiWFJsVnBXdUZfWjdkYXRGN2g4NHZwSUlLaVlGYnF4Zw?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "글로벌 증시 강세에도 투자자들은 여전히 미국 주식 선호 - IDNFinancials",
-      "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOd1E0ajdoMXNoMmlwYnpULW5mV1FMLUlEcXhDM2hmaU1KYm9Wd1dfbzQwOXVCVHZ1Q2ctVjQ2S0FWUlZ6QlJidHloZTdnX2xiSU1LYlI3ZHRQQVk0YXliLWpmdWJVaUVrWEs4eTViRHF6c1VWVWM0eFBabGlBX3FlVFdodk1LY1ZZd053d3RMZlFvUXFzTzl1QXFKSGFyTExqTS11TmJ6S0M2QVVLZzNnb0JHWEJXYmdDTTFFOXdJTW5FcmVEaFAxdU1hdnRVX01feFM5NFp5ZDRGWGM4NG00Rk9zRGhiQ0xUMGxHXzZiSmtGX3NEcHp1eTNLQkV3SFZCTDRyQXF1UWQ1bGx1dS1FNHY4X0QxNklhdW9LQkRPUjNjX1BxQTNmandOc2hDWmxxWmc0OVV5cE8tdTZwMHd0QjJNRzBTM2xya1BJckF4VHVFVjd2TDF1cFRRWG9RMGlSNFJtNVJSdE1oeTRBcXFXV1RSSFI?oc=5"
+      "title": "마이크론이 이끈 반등, 뉴욕증시 3대 지수 일제히 상승 - 네이버페이 머니스토리",
+      "source": "네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yRzVxdGZUMXlfdFhhcTdWMWpZdlJKbzNzeThpNGJ0ZVZCVU9Kd2wwVjR5ZTV0WFM1LS1CM016M19ZNUlQNjJMZ1FDSU9MMHJuR2lMYXptaGE?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "[3분증시] 뉴욕증시, AI 반도체주 강세에 일제히 상승 - 연합뉴스 한민족센터",
-      "source": "연합뉴스 한민족센터",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4TlZsVDJSdW1YOVdTZ3hhaW05YngtR3o0SUk3ZUtlTDRaWXpiLVVKd1ZZMm9zd3k0WG51c2pCU0pIUkFOZkRDbGxESkdrSlVlbzNrTXkxSVNUUlZqeENNZ29hSndVNGF5RjBBdk1kYW9kaGhF?oc=5"
+      "title": "기술주 반등에 뉴욕증시 회복…미국 주가지수 선물 상승 - Investing.com 한국어",
+      "source": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01NjltWmZjclUzYmQtNkhORW9VQnprLVlvYWxBSkdETnd1SG1JMlBqUko4RG1zaWlKMlhUcHVFcFV0OXBuMDJpTE0tc3dfdnpkQnRGWHg4cmFLcXRnZEx4XzBZSDlMaTlzRkxMTkFIUlA?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "[미국증시] 엔비디아 풋 접은 버리…장기 콜옵션 샀다 - 자본시장뉴스",
+      "source": "자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SZ3N2QlU5dVMzOHRoekU3ZkxzSExKZFBLc1RxZ1ZFR3pNTE9QRmEtSWFwanVEZDUyODR4QS15VWFRT2dTM1Rrd3EwZWtPTGdmSmxiZUVyMmVCR1AxdllvTWZITXc5RlB6?oc=5"
     },
     {
       "tag": "시장 뉴스",
