@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-17T05:37:59Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.17 14:37 (한국시간)",
+  "updatedAtISO": "2026-12-17T12:48:37Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.17 21:48 (한국시간)",
   "us10y": 4.84,
   "us30y": 5.24,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1347.68,
-  "usdJpy": 162.1,
-  "jpyKrw100": 831.4,
+  "usdKrw": 1346.18,
+  "usdJpy": 161.68,
+  "jpyKrw100": 832.65,
   "indices": {
     "kospi": {
-      "value": 5128.24,
-      "changePct": 1.76
+      "value": 5153.66,
+      "changePct": 2.26
     },
     "kosdaq": {
-      "value": 738.03,
-      "changePct": 0.75
+      "value": 743.46,
+      "changePct": 1.49
     },
     "sp500": {
       "value": 6974.08,
@@ -35,33 +35,33 @@
   "issues": [
     {
       "tag": "시장 뉴스",
+      "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로 - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "달러인덱스 DXY 강세 비트코인 미국 증시 반등 언제 시작될까? - 네이버 프리미엄콘텐츠",
+      "source": "네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04MjBaWGtBSjRxUWJZQndxR3o3aDhkRi12RGNnZzhzS2pPcWd2WjdEcFdvWjY4QlZQekx6N0YtRm1ybkhqMS1fS002MzlEOHVnVXhDcFZudjRkVjVMd0pCWVZZZ0lDX2lTWTd4ZG1jT2NPX1B2T1BZ?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감 - TWIG",
       "source": "TWIG",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fT1JVTGVadllCLWpKV29uWmVJcVBCaXI5cEgydTB2anlzM25xWmtuR0FfY3V0UEF6WmRwWlRUcVByTHhiWFJsVnBXdUZfWjdkYXRGN2g4NHZwSUlLaVlGYnF4Zw?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "마이크론이 이끈 반등, 뉴욕증시 3대 지수 일제히 상승 - 네이버페이 머니스토리",
-      "source": "네이버페이 머니스토리",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yRzVxdGZUMXlfdFhhcTdWMWpZdlJKbzNzeThpNGJ0ZVZCVU9Kd2wwVjR5ZTV0WFM1LS1CM016M19ZNUlQNjJMZ1FDSU9MMHJuR2lMYXptaGE?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "기술주 반등에 뉴욕증시 회복…미국 주가지수 선물 상승 - Investing.com 한국어",
+      "title": "UBS가 2027년 앞두고 미국보다 유로존 주식을 선호하는 이유 - Investing.com 한국어",
       "source": "Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01NjltWmZjclUzYmQtNkhORW9VQnprLVlvYWxBSkdETnd1SG1JMlBqUko4RG1zaWlKMlhUcHVFcFV0OXBuMDJpTE0tc3dfdnpkQnRGWHg4cmFLcXRnZEx4XzBZSDlMaTlzRkxMTkFIUlA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yN1FzeE9TX00yRnlXQUo1RzQ3R3ZFUDJWUHRJbGI3aUUybTJER25idkx4andoVmkzcmloUnA3dmc5QmZJbHgtM0NJV0pieXNUY2JmSHFqLVNXbzNrUG1zNFMyM2dvSW9yTkdfQ2FxV2g?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "[미국증시] 엔비디아 풋 접은 버리…장기 콜옵션 샀다 - 자본시장뉴스",
-      "source": "자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SZ3N2QlU5dVMzOHRoekU3ZkxzSExKZFBLc1RxZ1ZFR3pNTE9QRmEtSWFwanVEZDUyODR4QS15VWFRT2dTM1Rrd3EwZWtPTGdmSmxiZUVyMmVCR1AxdllvTWZITXc5RlB6?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜? - 매일경제 마켓",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5"
+      "title": "[亞증시-종합] 기술주 강세 속 日·臺 ↑…중국 혼조·홍콩 ↓ - KB Think",
+      "source": "KB Think",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TMEU2SUxNRmJiSHo5cUNkT0h5bm1SYkVyX3NTSkZ1MnZKZEhCUkFodngyMjE0QjI3RXVaMGk3REk5NXVIcnRvSDVpXzFSZUtKRm8xay1yZDZLeTNZay1jYVlnNGY2NFEyN21jX213d3h0UQ?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
