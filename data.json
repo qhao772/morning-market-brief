@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-18T09:22:49Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.18 18:22 (한국시간)",
+  "updatedAtISO": "2026-12-18T16:08:28Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.19 01:08 (한국시간)",
   "us10y": 4.9,
   "us30y": 5.3,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1347.48,
-  "usdJpy": 161.4,
-  "jpyKrw100": 834.87,
+  "usdKrw": 1342.8,
+  "usdJpy": 161.71,
+  "jpyKrw100": 830.37,
   "indices": {
     "kospi": {
       "value": 5150.48,
@@ -20,16 +20,16 @@
       "changePct": 0.47
     },
     "sp500": {
-      "value": 7196.6,
-      "changePct": 3.19
+      "value": 7283.53,
+      "changePct": 1.21
     },
     "nasdaq": {
-      "value": 24420.18,
-      "changePct": 4.14
+      "value": 24692.44,
+      "changePct": 1.11
     },
     "sox": {
-      "value": 10180.03,
-      "changePct": 8.65
+      "value": 10016.03,
+      "changePct": -1.61
     }
   },
   "issues": [
@@ -41,9 +41,15 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "[미국증시] 사상 최대 옵션 만기…반도체 랠리 시험대 - 자본시장뉴스",
-      "source": "자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MU1dwYXNpV3RGY2dTWV9tWVNsUG5OSFVxb0FHWVNJOGRoQTNaTDJrZkoxa0FYZWZ5OE1TeUlIYTVSOF85RFZhMmlJUksxNXh4VDE2aFVEMEZkZV9sSThNNkVoMHB5MnZB?oc=5"
+      "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍 - 한겨레",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nT3BVdnI2VURvendNMXNON1lEY1hQME9KZ1FpSnNlX0dnRnlWNXljZ2F1bEhIelFPNnJmOUh4WVJfOEVGWWZwTHBEeENCckJFb3ZfdW02S1lYT1JoODlfX2RVbjVFbWc?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로 - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9heHFoVU1pTjVNQ21KcmVtS2dpVEJfUTlZb1JjbUxxNDk5Y2c4ZGJ3QnEzcmxHczY0ZVhOUWIwNDd3ZjVnLVNuOEF5MjY4bzMtWExpZ3lwMWxTRndyQUc5StIBYEFVX3lxTE9heHFoVU1pTjVNQ21KcmVtS2dpVEJfUTlZb1JjbUxxNDk5Y2c4ZGJ3QnEzcmxHczY0ZVhOUWIwNDd3ZjVnLVNuOEF5MjY4bzMtWExpZ3lwMWxTRndyQUc5Sg?oc=5"
     },
     {
       "tag": "시장 뉴스",
@@ -53,15 +59,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 폭등! 그러나 마이크론 급락 중 - 네이버 프리미엄콘텐츠",
-      "source": "네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVVE1NWdFNG9pU2QzTDlYRTVyTUZ0OVFJb0YtT3NjS2sxSkRnNnk5NzQ0MTREYVNFUHpIYktta2VFR2N0RlpSVkFyNzhsYzRaYkllYmhHeGoyRVhseW45bDd0SHdiOExXcFNYSnY0dlM5NlB4eWpGV25xV2ZNdTREX1FrR2xFVEIyU2pj?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[亞증시-종합] 美 기술주 급등 힘입어 日·臺·홍콩 ↑…중국 홀로 혼조 - KB Think",
-      "source": "KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHVm1Sam9CUjNUb2tmRDl0UU1NNTd1NjB5c1dFYTBaN3R0emY0dnNvRUtfajZzT0U5OGtJRktaWjA1TU15WnA1bUJjUV95TkhrWFJOWktPRW1fVnl1R3JXTWtpbWxYajVFX1psT1FSVnhfUQ?oc=5"
+      "title": "미국증시 장초반 혼조…다우 0.25% 상승·나스닥 0.05% 하락 - 톱스타뉴스",
+      "source": "톱스타뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ncC1OeGlVVkVndkNqOTRzbm5adDBSQU1JS05HNERqT1kxamVDRks2Q3A5Tkk2UGx6UWJfMnJNNXhINGZ1T196WFhYUFQ4TnJuempsWXQwem1CdVFNNVJ2U3F1NnlBYlhnQXJTYTFHMTJMQQ?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
