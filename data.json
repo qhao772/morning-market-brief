@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-17T22:43:45Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.18 07:43 (한국시간)",
+  "updatedAtISO": "2026-12-18T02:02:44Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.18 11:02 (한국시간)",
   "us10y": 4.9,
   "us30y": 5.3,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1339.85,
-  "usdJpy": 161.47,
-  "jpyKrw100": 829.77,
+  "usdKrw": 1338.68,
+  "usdJpy": 161.22,
+  "jpyKrw100": 830.37,
   "indices": {
     "kospi": {
-      "value": 5153.66,
-      "changePct": 2.26
+      "value": 5183.12,
+      "changePct": 0.57
     },
     "kosdaq": {
-      "value": 743.46,
-      "changePct": 1.49
+      "value": 750.9,
+      "changePct": 1.0
     },
     "sp500": {
       "value": 7196.6,
@@ -35,33 +35,33 @@
   "issues": [
     {
       "tag": "시장 뉴스",
+      "title": "[미국증시] 사상 최대 옵션 만기…반도체 랠리 시험대 - 자본시장뉴스",
+      "source": "자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MU1dwYXNpV3RGY2dTWV9tWVNsUG5OSFVxb0FHWVNJOGRoQTNaTDJrZkoxa0FYZWZ5OE1TeUlIYTVSOF85RFZhMmlJUksxNXh4VDE2aFVEMEZkZV9sSThNNkVoMHB5MnZB?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로 - 연합뉴스",
       "source": "연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "IREN 주가, 미국 증시 개장 전 7.2% 급등한 이유는? - Investing.com 한국어",
-      "source": "Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWZFpNdTN2cnZjZlFKV3JDWVRtY19iYzRfTmw4SEZSMHd4Rk45YWRVblBFX1U4aEtRdm1od0oxX0RtbTdmV0t5WWtrZnpZNjRCczkzSzlrLUttTlpaUThjbk1PdU4yc2NJQW1id3VLSTNhb3VRMC1j?oc=5"
+      "title": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\" - KB Think",
+      "source": "KB Think",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04Y2s2OFVUOUVKZzhnZkpuajhIWjdWdVM3X2EzOGZTUDlIb0pmMFNOSUl1Qml5OUZQcWRsWGo5b1VYbFUxeFF5dzBiNVN6S3RmdHF0M3lXY0wxajJ5TG5pZVVRZ0lTWlk1bzM3Q1hSWFI4UQ?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국증시 나스닥 4.14% 급등…엔비디아 규제 우려 완화, AI주 반등 - 톱스타뉴스",
-      "source": "톱스타뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kSXQ2RWJmcTdqZEkzRlY5ejdGRzJHRWFocEpUVVkyTkc4R2l4Mm9rSFdkWUxraVFxNWNaaUF6NmY1QlZtMVlQZmFXM0tYTWMxTkpXTm44eHNyNnJlUVhMMnhqLVNDR3U5a2hpMkE2YkpJQQ?oc=5"
+      "title": "미국 증시 폭등! 그러나 마이크론 급락 중 - 네이버 프리미엄콘텐츠",
+      "source": "네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVVE1NWdFNG9pU2QzTDlYRTVyTUZ0OVFJb0YtT3NjS2sxSkRnNnk5NzQ0MTREYVNFUHpIYktta2VFR2N0RlpSVkFyNzhsYzRaYkllYmhHeGoyRVhseW45bDd0SHdiOExXcFNYSnY0dlM5NlB4eWpGV25xV2ZNdTREX1FrR2xFVEIyU2pj?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "뉴욕 증시 급등했지만...'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운] - 한국경제",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11cGpNWXV3eWZtRWVQamVPME1hWW9nbVVCNWNFMWl6VE9xRDdfYWxDYmJTdGNCMXFEa2dWbzZpdkFRZjJUc3dCMENWYjhYVXVCVGo2UFl3T0J6UQ?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 - BBC",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5"
+      "title": "[마켓뷰] 美 AI주 급등…'이틀 연속 상승' 코스피, 반등세 이어가나 - 매일경제 마켓",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YOEd1cjgySzRfTndEeUxyMUZPZ05uMnlNNzZQdFZCRXVEbWZSTXdhbHR1eWc1OU1tdmJnTzctUmRaYW9ObjJ4elNEa0thWlA0MlE?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
