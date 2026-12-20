@@ -1,6 +1,6 @@
 {
-  "updatedAtISO": "2026-12-20T18:14:13Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.21 03:14 (한국시간)",
+  "updatedAtISO": "2026-12-20T22:13:40Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.21 07:13 (한국시간)",
   "us10y": 4.99,
   "us30y": 5.38,
   "fedFundsLow": 4.0,
@@ -8,8 +8,8 @@
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
   "usdKrw": 1344.36,
-  "usdJpy": 161.78,
-  "jpyKrw100": 830.99,
+  "usdJpy": 161.7,
+  "jpyKrw100": 831.4,
   "indices": {
     "kospi": {
       "value": 5150.48,
@@ -35,15 +35,15 @@
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "Investing.com이 주목하는 이번 주 미국 증시 7종목: 12월 21~25일, 2026년 By Investing.com - Investing.com 한국어",
-      "source": "Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfcy10QXREdFpsVGJ1Q19uM2xTdy1yUUVrdmJyaXNiNWoxakdSUXNMUTcxekRqc1hvbk5vN1p5WnlfVUYyQkVTam5pdGVuN2ZoQS05R1drSVNpdUE1VEp5UFNkYUFXVG82MTcyOWZvSWw?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
       "title": "미국 증시, 4년 만에 산타랠리 올까? - 데일리바이트",
       "source": "데일리바이트",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QVzc0ZFpaQ1hidldWME5INHZPRVNwZmszNFE5LVIxaTNRN0dHMk84SWwzM2hDbzFDZ1Q0OUlXNEVtX0QyUXZyeVZ4WS00cFdER3ZPQmE5OUlfVFNJRHdnT2pWcHNwUkFLU1gxcFEzV2tIVWotRThwdlM0b2tLcWc?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "Investing.com 선정 12월 21~25일 주목할 종목 7선 By Investing.com - Investing.com 한국어",
+      "source": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfcy10QXREdFpsVGJ1Q19uM2xTdy1yUUVrdmJyaXNiNWoxakdSUXNMUTcxekRqc1hvbk5vN1p5WnlfVUYyQkVTam5pdGVuN2ZoQS05R1drSVNpdUE1VEp5UFNkYUFXVG82MTcyOWZvSWw?oc=5"
     },
     {
       "tag": "시장 뉴스",
@@ -59,9 +59,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "美 ETF로 자금 몰려…올 2조달러 '밀물' - 매일경제 마켓",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WRUpvY2ZIeGwxZllLVkdPd2dNZ2h0UUhhRTYwVHJwSTZqU0tEdGlaeTdyWHlXTm9vaDE3QXZwRkhQNW11OFl2NXltQ0xNWW1PdlE?oc=5"
+      "title": "3년 연속 실패한 산타 랠리 올해는?…숏 감마 랠리 이어질까[이번주 美 증시는] - 머니투데이",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqTkN2M0FiNlBhWWlkZjlEVVp0VWQtUHJ6RTJkT2Njc2RpaTN4a3dlSW9iU2NOMTBlTE8wb0tfa2dwOFpnZWh2bWpHTUJFcTRYSWJZNWlndWVzckJwUG1jb0pGNWpNeFFu0gFuQVVfeXFMTVptTzJiVVhEQnFsVmNMcFRjd2NyS2JHQVBwVERYbXlSY1lOR2ZVN1U4TmlXbGwtQ1JodWU5UG1OdVVJN3h6NkF2NkNsTkJVcjVMbm4zWHJiMzJQQjdWdEFiVW1LejdreTJCcnc4QWc?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
