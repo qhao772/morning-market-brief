@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-20T22:13:40Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.21 07:13 (한국시간)",
+  "updatedAtISO": "2026-12-21T01:57:00Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.21 10:57 (한국시간)",
   "us10y": 4.99,
   "us30y": 5.38,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1344.36,
-  "usdJpy": 161.7,
-  "jpyKrw100": 831.4,
+  "usdKrw": 1339.58,
+  "usdJpy": 161.66,
+  "jpyKrw100": 828.62,
   "indices": {
     "kospi": {
-      "value": 5150.48,
-      "changePct": -0.06
+      "value": 5172.46,
+      "changePct": 0.43
     },
     "kosdaq": {
-      "value": 746.92,
-      "changePct": 0.47
+      "value": 757.1,
+      "changePct": 1.36
     },
     "sp500": {
       "value": 7301.33,
@@ -35,33 +35,33 @@
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시, 4년 만에 산타랠리 올까? - 데일리바이트",
-      "source": "데일리바이트",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QVzc0ZFpaQ1hidldWME5INHZPRVNwZmszNFE5LVIxaTNRN0dHMk84SWwzM2hDbzFDZ1Q0OUlXNEVtX0QyUXZyeVZ4WS00cFdER3ZPQmE5OUlfVFNJRHdnT2pWcHNwUkFLU1gxcFEzV2tIVWotRThwdlM0b2tLcWc?oc=5"
+      "title": "코스피, 미국 증시 훈풍에 5200선 회복 - 뉴스토마토",
+      "source": "뉴스토마토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sM09QcVRRWjRRU1JKREMtZ0UzQVItV2NldElwbWRaMld6V2hDSTYzOUxFWkFONmdRdGR5SXp4aGRZSjV2RWJRM3FMQjczdGI3OUJJb3JfR09ZZzR5enF1MA?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "Investing.com 선정 12월 21~25일 주목할 종목 7선 By Investing.com - Investing.com 한국어",
-      "source": "Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfcy10QXREdFpsVGJ1Q19uM2xTdy1yUUVrdmJyaXNiNWoxakdSUXNMUTcxekRqc1hvbk5vN1p5WnlfVUYyQkVTam5pdGVuN2ZoQS05R1drSVNpdUE1VEp5UFNkYUFXVG82MTcyOWZvSWw?oc=5"
+      "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNmZJOXdWQmZPQnViVUJrcDZqWGRlMUlsVGNCdGdDdTBuR3R1ZlAtLUZuWEd5NldRTm5BNTlZbkFpM19sTHgtbl9kVkc3N2dPZ3JKcXdxT3lyVVE?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 강세에도 하락 출발…5,100대서 등락 - 연합뉴스TV",
-      "source": "연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGWVhCdW5UWnBrZlNldC1pdXhVYUVDaVlCUkJHXzE0SXZUNWxoRlNtVXJOeEM5WHp2SXJJTEdpRmhtOTJVbkdRdnBhb2FiaC1vaVYyUDJjckRVWkQyWk1oaXJnb0pDcTg?oc=5"
+      "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" - MBC 뉴스",
+      "source": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CcXVtUDFqblAtellEY2lHQ3BXZ2ZGZ0F3WXNmZlo5MW15aFR6aHpiaHdBLUdXOHhScWJ6X0l4X3B0bnpGN29YSnhsQnRzRnFFbm5hMlRseXdxbEpxZ1Y3N01DNWNWS1l1NENXMlZhTDZmQnd2Q2fSAXZBVV95cUxOVlMza0VkZGwyMjlVQVNrX2RIV194QTJBa3ZtNXltd0FDbVdSTngtNkJRYVVjZS0wM2FvSTZId3Jpa2tOSldmWlFxM3FSQmN3Ny1BTDRWSEFzTTI3VDNtejBJU0d1SUx3THlNaVZjWTlrTjJqVVBR?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 날았는데 코스피는 ‘찔끔’…이번 주 산타랠리 올까 - 한경매거진",
-      "source": "한경매거진",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jZUFfUEZmYXp0akNhUmdDczhENjc3TUp5d3R0ZHRvVzZTRFU3eUdSY3EzRERYWmlJV1AwU2RacjNlYUFWUVU5VUljelFTRVJfVzBJWmV3V1RJRGFRaTRvUjlVTHhXTzdQY3h0Nw?oc=5"
+      "title": "국내외 주식 거래시간과 2026년 증시 폐장일·2027년 개장일 - KB Think",
+      "source": "KB Think",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PWl81MG0wLWxtUXJfVTgtMWRhdE9xLVBCamN4c2xBU080c2dSUDBSZ1ZJM3UxYkRtTGQ3WDR5ZjR4UHgzTE14TDRSX2VEWWxQSW9fX2pFZW5rcjd0d3o3bHNmbGpUQ2FCRVhB?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "3년 연속 실패한 산타 랠리 올해는?…숏 감마 랠리 이어질까[이번주 美 증시는] - 머니투데이",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqTkN2M0FiNlBhWWlkZjlEVVp0VWQtUHJ6RTJkT2Njc2RpaTN4a3dlSW9iU2NOMTBlTE8wb0tfa2dwOFpnZWh2bWpHTUJFcTRYSWJZNWlndWVzckJwUG1jb0pGNWpNeFFu0gFuQVVfeXFMTVptTzJiVVhEQnFsVmNMcFRjd2NyS2JHQVBwVERYbXlSY1lOR2ZVN1U4TmlXbGwtQ1JodWU5UG1OdVVJN3h6NkF2NkNsTkJVcjVMbm4zWHJiMzJQQjdWdEFiVW1LejdreTJCcnc4QWc?oc=5"
+      "title": "미중 정상회담 마무리에 뉴욕증시 사흘 연속 상승 - 네이버페이 머니스토리",
+      "source": "네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TZmlWX1otVjg2QnpCTjdaTGJwc19feGFjeVBBYmxRM1hqUnktNUZ2cnVEM1ZzckJVSjg3TUh3d2ktU0pMS1RLa0hHTWQ5d2loVmx3M0U5eGY?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
