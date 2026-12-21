@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-21T01:57:00Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.21 10:57 (한국시간)",
+  "updatedAtISO": "2026-12-21T08:43:48Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.21 17:43 (한국시간)",
   "us10y": 4.99,
   "us30y": 5.38,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1339.58,
-  "usdJpy": 161.66,
-  "jpyKrw100": 828.62,
+  "usdKrw": 1334.37,
+  "usdJpy": 161.55,
+  "jpyKrw100": 825.96,
   "indices": {
     "kospi": {
-      "value": 5172.46,
-      "changePct": 0.43
+      "value": 5290.34,
+      "changePct": 2.71
     },
     "kosdaq": {
-      "value": 757.1,
-      "changePct": 1.36
+      "value": 759.19,
+      "changePct": 1.64
     },
     "sp500": {
       "value": 7301.33,
@@ -35,15 +35,21 @@
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "코스피, 미국 증시 훈풍에 5200선 회복 - 뉴스토마토",
-      "source": "뉴스토마토",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sM09QcVRRWjRRU1JKREMtZ0UzQVItV2NldElwbWRaMld6V2hDSTYzOUxFWkFONmdRdGR5SXp4aGRZSjV2RWJRM3FMQjczdGI3OUJJb3JfR09ZZzR5enF1MA?oc=5"
+      "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\" - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" - 연합뉴스",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNmZJOXdWQmZPQnViVUJrcDZqWGRlMUlsVGNCdGdDdTBuR3R1ZlAtLUZuWEd5NldRTm5BNTlZbkFpM19sTHgtbl9kVkc3N2dPZ3JKcXdxT3lyVVE?oc=5"
+      "title": "서학개미, 25년간 쉬지않고 미국주식 샀더니…1000조원 큰손됐다 - 매일경제 마켓",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZbUNKdWtDdTRuNjcxN2ViUzlGWF93ZHFYQndmR1BXU2VXaGVLMUhmWGhNbUFhSWVKbDR6SWlTbEZLVTdsdU1DMG1ETDFtdTZmYVE?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "코스피, 미국 증시 훈풍에 5200선 회복 - 뉴스토마토",
+      "source": "뉴스토마토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sM09QcVRRWjRRU1JKREMtZ0UzQVItV2NldElwbWRaMld6V2hDSTYzOUxFWkFONmdRdGR5SXp4aGRZSjV2RWJRM3FMQjczdGI3OUJJb3JfR09ZZzR5enF1MA?oc=5"
     },
     {
       "tag": "시장 뉴스",
@@ -56,12 +62,6 @@
       "title": "국내외 주식 거래시간과 2026년 증시 폐장일·2027년 개장일 - KB Think",
       "source": "KB Think",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PWl81MG0wLWxtUXJfVTgtMWRhdE9xLVBCamN4c2xBU080c2dSUDBSZ1ZJM3UxYkRtTGQ3WDR5ZjR4UHgzTE14TDRSX2VEWWxQSW9fX2pFZW5rcjd0d3o3bHNmbGpUQ2FCRVhB?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "미중 정상회담 마무리에 뉴욕증시 사흘 연속 상승 - 네이버페이 머니스토리",
-      "source": "네이버페이 머니스토리",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TZmlWX1otVjg2QnpCTjdaTGJwc19feGFjeVBBYmxRM1hqUnktNUZ2cnVEM1ZzckJVSjg3TUh3d2ktU0pMS1RLa0hHTWQ5d2loVmx3M0U5eGY?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
