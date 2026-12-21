@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-21T08:43:48Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.21 17:43 (한국시간)",
+  "updatedAtISO": "2026-12-21T18:49:25Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.22 03:49 (한국시간)",
   "us10y": 4.99,
   "us30y": 5.38,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1334.37,
-  "usdJpy": 161.55,
-  "jpyKrw100": 825.96,
+  "usdKrw": 1333.3,
+  "usdJpy": 161.62,
+  "jpyKrw100": 824.94,
   "indices": {
     "kospi": {
       "value": 5290.34,
@@ -20,16 +20,16 @@
       "changePct": 1.64
     },
     "sp500": {
-      "value": 7301.33,
-      "changePct": 1.46
+      "value": 7339.32,
+      "changePct": 0.52
     },
     "nasdaq": {
-      "value": 24888.18,
-      "changePct": 1.92
+      "value": 24967.17,
+      "changePct": 0.32
     },
     "sox": {
-      "value": 10194.41,
-      "changePct": 0.14
+      "value": 10011.22,
+      "changePct": -1.8
     }
   },
   "issues": [
@@ -41,9 +41,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "서학개미, 25년간 쉬지않고 미국주식 샀더니…1000조원 큰손됐다 - 매일경제 마켓",
+      "title": "韓, 5년간 미국주식 284조원 쓸어담아…조세피난처 빼면 세계1위 - 매일경제 마켓",
       "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZbUNKdWtDdTRuNjcxN2ViUzlGWF93ZHFYQndmR1BXU2VXaGVLMUhmWGhNbUFhSWVKbDR6SWlTbEZLVTdsdU1DMG1ETDFtdTZmYVE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93b2w3OGtsSW1KeXNGUE5iaDYzSTZqZGhubkNZX1ZjS1pmMEdjNXE4aU5sUEQxaEoxOHNuOU1yNEpoMm1pQXdwLUtFUUQ0elNmbHc?oc=5"
     },
     {
       "tag": "시장 뉴스",
@@ -53,15 +53,15 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\" - MBC 뉴스",
-      "source": "MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CcXVtUDFqblAtellEY2lHQ3BXZ2ZGZ0F3WXNmZlo5MW15aFR6aHpiaHdBLUdXOHhScWJ6X0l4X3B0bnpGN29YSnhsQnRzRnFFbm5hMlRseXdxbEpxZ1Y3N01DNWNWS1l1NENXMlZhTDZmQnd2Q2fSAXZBVV95cUxOVlMza0VkZGwyMjlVQVNrX2RIV194QTJBa3ZtNXltd0FDbVdSTngtNkJRYVVjZS0wM2FvSTZId3Jpa2tOSldmWlFxM3FSQmN3Ny1BTDRWSEFzTTI3VDNtejBJU0d1SUx3THlNaVZjWTlrTjJqVVBR?oc=5"
+      "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만] - 한국경제",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yYkhfalcyNFpyM1U2Yl9LMllSRDYwNnpQV3pKQ0VwQ1U5UHpPUFRhcjBCZlF0RWwzXzFFM3dVV1QweW9Ca2JMX01XS2diaFozdHgtSlNNZ0tCdw?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "국내외 주식 거래시간과 2026년 증시 폐장일·2027년 개장일 - KB Think",
-      "source": "KB Think",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PWl81MG0wLWxtUXJfVTgtMWRhdE9xLVBCamN4c2xBU080c2dSUDBSZ1ZJM3UxYkRtTGQ3WDR5ZjR4UHgzTE14TDRSX2VEWWxQSW9fX2pFZW5rcjd0d3o3bHNmbGpUQ2FCRVhB?oc=5"
+      "title": "미국 증시 강세에도 하락 출발…5,100대서 등락 - 연합뉴스TV",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGWVhCdW5UWnBrZlNldC1pdXhVYUVDaVlCUkJHXzE0SXZUNWxoRlNtVXJOeEM5WHp2SXJJTEdpRmhtOTJVbkdRdnBhb2FiaC1vaVYyUDJjckRVWkQyWk1oaXJnb0pDcTg?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
