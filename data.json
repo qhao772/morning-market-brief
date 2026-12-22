@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-22T16:37:02Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.23 01:37 (한국시간)",
-  "us10y": 4.98,
-  "us30y": 5.37,
+  "updatedAtISO": "2026-12-22T21:51:31Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.23 06:51 (한국시간)",
+  "us10y": 5.02,
+  "us30y": 5.41,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1336.91,
-  "usdJpy": 161.63,
-  "jpyKrw100": 827.12,
+  "usdKrw": 1336.92,
+  "usdJpy": 161.67,
+  "jpyKrw100": 826.94,
   "indices": {
     "kospi": {
       "value": 5173.41,
@@ -20,16 +20,16 @@
       "changePct": -1.97
     },
     "sp500": {
-      "value": 7296.42,
-      "changePct": -0.72
+      "value": 7318.07,
+      "changePct": -0.42
     },
     "nasdaq": {
-      "value": 24634.59,
-      "changePct": -1.53
+      "value": 24745.98,
+      "changePct": -1.08
     },
     "sox": {
-      "value": 9545.86,
-      "changePct": -5.73
+      "value": 9662.64,
+      "changePct": -4.57
     }
   },
   "issues": [
@@ -41,15 +41,15 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "‘산타클로스 랠리’는 이듬해 미국 증시에 무엇을 시사하나? - Investing.com 한국어",
-      "source": "Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QS1hHRm9lazZBRW5MU0ExRktsUzFISk5NX2dnemhkM1VPaVBCdHlBRmpyMmF3ckZjeUhSMTFaZnlqS1J0ZGdRRGg1VTUyX2NQbGd4djVIdGJBOXROMEVRYWNCM1lUNFNiT0x4TV9LbDI?oc=5"
+      "title": "미국증시 마감 1시간 前...나스닥 & 반도체주 '급락', 4대지수 '하락' - 초이스경제",
+      "source": "초이스경제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvTzQ4MTVtRDdiNkRob25fcTNEaG4tOS0wM25fdEFtNUczMlFUM24zc0duc1h2M0dXSk9vcjRYaGdJbHpGVzNlbUVfY1V4d1FaUTFkNTJCT2F4VDJISzl4cFcxLW9VblBLbEFvalhqY27SAXNBVV95cUxOcTF0M2MwYjM2aGh4b1A1MjZFMEo5RUNfUW5ZNXgtVjZZOG5adjBVVmZqQ1NVZDVQVENtdVpUY2x1Z1E3ZktuRnRLTTlTS1pVbEtuSHlKYkY2WUNqMW1kcHd6cE5jdG1ReG9sTUhFMHpMYURR?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "국내·미국 증시 연말 휴장일은 언제…크리스마스부터 새해까지 거래 달력 - 강릉뉴스",
-      "source": "강릉뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyZDlmS1U4NU5iU0J2TjdIWUVva1I2RS1zdmhFS3M5SmpkN3M5VUhNc0k1cXJCN3drYWtPYnJLS0RuaUl0bG93bDJaUlc2SEhCSEhWMW9NNUpRbmU1WXZqNGUwX1NmdjZDc05JZVc3dw?oc=5"
+      "title": "AI·반도체주 반등에 다시 살아난 미국 증시 - 네이버페이 머니스토리",
+      "source": "네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9INE1sX1ZjN2FZeDlDQXEyUVdNXzV5bjZyelZGcEpXczRjRTQxU1JiQkdLWWhxYjJjWGFHOFc0S2pkVXJwODVBSHNaVVJ2TVZGTUE?oc=5"
     },
     {
       "tag": "시장 뉴스",
@@ -59,9 +59,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "코스피, 미국 증시 훈풍에 5200선 회복 - 뉴스토마토",
-      "source": "뉴스토마토",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wVzItbzkxUjItRF9pYXVCbXRCTDVobVRURDdtdHVtdzUzMmc3N1V6V2NzamRwcldnc1k1QnVkSS1nZFg0TC1jVXNqdl9KTGFfSGVoRU1JVzRJLTBYTXhKMQ?oc=5"
+      "title": "산타 랠리 주춤하나…미국 증시 약세론자들 물러서지 않아 - Investing.com 한국어",
+      "source": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CMldlSVlRRk9sQ1pBckhwQWxKWXJEWXhpdEFMSXRKQkVMTm13TFpoWHF0amZuTGQ4ZTZKZjJMOGI1NlhWWFA4Z2h4a1JyVXFpUFV6SWRodk9iaUI1WDhZQlhCTW9SejQyNzlaQkdSbU0?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
