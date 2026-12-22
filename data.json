@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-22T01:16:47Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.22 10:16 (한국시간)",
+  "updatedAtISO": "2026-12-22T08:42:22Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.22 17:42 (한국시간)",
   "us10y": 4.98,
   "us30y": 5.37,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1334.24,
-  "usdJpy": 161.71,
-  "jpyKrw100": 825.06,
+  "usdKrw": 1340.6,
+  "usdJpy": 161.49,
+  "jpyKrw100": 830.15,
   "indices": {
     "kospi": {
-      "value": 5209.51,
-      "changePct": -1.53
+      "value": 5173.41,
+      "changePct": -2.21
     },
     "kosdaq": {
-      "value": 749.21,
-      "changePct": -1.31
+      "value": 744.27,
+      "changePct": -1.97
     },
     "sp500": {
       "value": 7349.16,
@@ -35,33 +35,33 @@
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "[미국증시] S&P500 강세론 부활…6600선 추락 경고 - 자본시장뉴스",
+      "title": "[미국증시] 성장주가 가치주보다 싸다…금융위기 후 처음 - 자본시장뉴스",
       "source": "자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Dc1hmeFJUeTRtS0hmcm9GNzhQYmt4UHloQ2dSS0Y1ZE1XLWZFaFJiOEtFSnN0X2JyRzlKWlVZSUJzdTlxT2RhWWEtcHlTLXVmb2c1RWY2RTZpWndSRDkwbkthM2hPb3Zq?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XNTZ4ek5ycDdVUEVGZ3hCQzRielpvVncyZ1BBNjVrclp4TmFGYmdtNlRUU3NJTGQ0d3RzbW9ONFZfVm5JeVdiZ0c5VHdIclZXbWlXeHdOQnhETllhV2F3T0NFRFl1b0pP?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국증시 다우지수 '상승'..보잉·알파벳·아마존·애플·MSFT '활짝' - 초이스경제",
-      "source": "초이스경제",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHc3E5TmlNdkxoRzBOVUY0V2k4MHZwT0szaUN1YmZYWndpYktybGw3cjZCTXBnNE5rMXBzaFVfa012VmVQdlNNV1RvZUFWTW5GMTFUY0NtWWpxTWJmekZ2ZE9hdDl6emtTcGlMX05pYnHSAXNBVV95cUxPMDR6eVZkblNwQjhsS1ZicUxWY1BLREJuejNhWDdWWnAyeTVpaEc2TDFhUU41UzZmc2Q3RnhnWHFienMtQ1JJdkVRMjZJcjNBeDFSWi1jQkNTcEM5OWQyVHZoSk1BUVFFTVdIUWlLQ2RwSHJv?oc=5"
+      "title": "국내·미국 증시 연말 휴장일은 언제…크리스마스부터 새해까지 거래 달력 - 강릉뉴스",
+      "source": "강릉뉴스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyZDlmS1U4NU5iU0J2TjdIWUVva1I2RS1zdmhFS3M5SmpkN3M5VUhNc0k1cXJCN3drYWtPYnJLS0RuaUl0bG93bDJaUlc2SEhCSEhWMW9NNUpRbmU1WXZqNGUwX1NmdjZDc05JZVc3dw?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시, 4년 만에 산타랠리 올까? - 네이버 프리미엄콘텐츠",
-      "source": "네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUh2MEpxYVc1R0s1UUd0aDBQTzNPN0JDMzEydnNqb3pxUWh1aHdPX0pmYVlFYVUxRk16Zl9EcFR6TG85ZUFjWWczVUhQU05yeFJrdFdEa2tfV1J3VEZndHctWnNISW9XdzVGU3hkbEJfU0VFa2dvQzltTGhCclh0WA?oc=5"
+      "title": "“미국주식 분석도 AI로”…한국투자증권, MTS 경쟁력 강화 - 디지털데일리",
+      "source": "디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91ZEY1azdfeWoxQ0xYMXg5bGlFRHRHZ3pxX0ppRW1zbUd5RnoweVViWU9wNE8zQ3JYbExUUkdVRjd2bkV1cEpQa0std2dzandZQl9HSDBwQ3hkN29ETEszdGpNUDg?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국증시 전망, 선물 동반 상승…엔비디아 강세·마이크론 약세, 국채금리 5% 변수 - 톱스타뉴스",
-      "source": "톱스타뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qYi15Ym4zS2ZiQ1k2OXVKYkZuOGs3VDE0VkxfYVFLWHcxSk0tdVV3MVRYU2JDSzktaVVBdGtfZDhQZGlNZTMxSWRpbkdaSWFHM2duRmotdWNDT0dXS3Npc0ZqYVc0YnBpLV9ZM1RsUjZOQQ?oc=5"
+      "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\" - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국증시 나흘연속 상승...빅테크주 강세 지속, 산타랠리는? - 초이스경제",
-      "source": "초이스경제",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50eG9TOUl0bjNPdkZhVEJVMDNvVmhFSks3X05WZjdVN0p6XzY4Q3U5TkJFcUZCVmY0MlF1eFZmUmc0THpMaTV6UjFjT2UxMkxTZm1tRkZId2d5MldUdWotSktyTmoyckVWcTNNQTBrc0rSAXNBVV95cUxON3ZfMkdDNzE3UG1mSjBkV1JoWnpaSHljaUNHMTF5YjFhN3dZLWp6bEZtQzVBWlZLTU00cWhqZFlPa3dpQmVjb1pqaGo2TUYzVFplNlRqdk1TTkpaSGdzVGJrVXpFYnJmdHAxc2RmRW8zOHJr?oc=5"
+      "title": "美 증시 올라도 힘 못받은 코스피…반도체 지수가 더 큰 영향 - 한국경제",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44UTBqcm85VmxsZmM2RVd0aXAycmhmcU5CY3RhZ0V3NlZSbV9MalgwN2Z1S3VwU2oxTTRQdXBidzUxQThPLWN0S3hIQlFaSEU4Q01ybFVtLVl1UQ?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
