@@ -1,67 +1,67 @@
 {
-  "updatedAtISO": "2026-12-21T18:49:25Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.22 03:49 (한국시간)",
-  "us10y": 4.99,
-  "us30y": 5.38,
+  "updatedAtISO": "2026-12-22T01:16:47Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.22 10:16 (한국시간)",
+  "us10y": 4.98,
+  "us30y": 5.37,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1333.3,
-  "usdJpy": 161.62,
-  "jpyKrw100": 824.94,
+  "usdKrw": 1334.24,
+  "usdJpy": 161.71,
+  "jpyKrw100": 825.06,
   "indices": {
     "kospi": {
-      "value": 5290.34,
-      "changePct": 2.71
+      "value": 5209.51,
+      "changePct": -1.53
     },
     "kosdaq": {
-      "value": 759.19,
-      "changePct": 1.64
+      "value": 749.21,
+      "changePct": -1.31
     },
     "sp500": {
-      "value": 7339.32,
-      "changePct": 0.52
+      "value": 7349.16,
+      "changePct": 0.66
     },
     "nasdaq": {
-      "value": 24967.17,
-      "changePct": 0.32
+      "value": 25017.28,
+      "changePct": 0.52
     },
     "sox": {
-      "value": 10011.22,
-      "changePct": -1.8
+      "value": 10125.62,
+      "changePct": -0.68
     }
   },
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\" - 연합뉴스",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5"
+      "title": "[미국증시] S&P500 강세론 부활…6600선 추락 경고 - 자본시장뉴스",
+      "source": "자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Dc1hmeFJUeTRtS0hmcm9GNzhQYmt4UHloQ2dSS0Y1ZE1XLWZFaFJiOEtFSnN0X2JyRzlKWlVZSUJzdTlxT2RhWWEtcHlTLXVmb2c1RWY2RTZpWndSRDkwbkthM2hPb3Zq?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "韓, 5년간 미국주식 284조원 쓸어담아…조세피난처 빼면 세계1위 - 매일경제 마켓",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93b2w3OGtsSW1KeXNGUE5iaDYzSTZqZGhubkNZX1ZjS1pmMEdjNXE4aU5sUEQxaEoxOHNuOU1yNEpoMm1pQXdwLUtFUUQ0elNmbHc?oc=5"
+      "title": "미국증시 다우지수 '상승'..보잉·알파벳·아마존·애플·MSFT '활짝' - 초이스경제",
+      "source": "초이스경제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHc3E5TmlNdkxoRzBOVUY0V2k4MHZwT0szaUN1YmZYWndpYktybGw3cjZCTXBnNE5rMXBzaFVfa012VmVQdlNNV1RvZUFWTW5GMTFUY0NtWWpxTWJmekZ2ZE9hdDl6emtTcGlMX05pYnHSAXNBVV95cUxPMDR6eVZkblNwQjhsS1ZicUxWY1BLREJuejNhWDdWWnAyeTVpaEc2TDFhUU41UzZmc2Q3RnhnWHFienMtQ1JJdkVRMjZJcjNBeDFSWi1jQkNTcEM5OWQyVHZoSk1BUVFFTVdIUWlLQ2RwSHJv?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "코스피, 미국 증시 훈풍에 5200선 회복 - 뉴스토마토",
-      "source": "뉴스토마토",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sM09QcVRRWjRRU1JKREMtZ0UzQVItV2NldElwbWRaMld6V2hDSTYzOUxFWkFONmdRdGR5SXp4aGRZSjV2RWJRM3FMQjczdGI3OUJJb3JfR09ZZzR5enF1MA?oc=5"
+      "title": "미국 증시, 4년 만에 산타랠리 올까? - 네이버 프리미엄콘텐츠",
+      "source": "네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUh2MEpxYVc1R0s1UUd0aDBQTzNPN0JDMzEydnNqb3pxUWh1aHdPX0pmYVlFYVUxRk16Zl9EcFR6TG85ZUFjWWczVUhQU05yeFJrdFdEa2tfV1J3VEZndHctWnNISW9XdzVGU3hkbEJfU0VFa2dvQzltTGhCclh0WA?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만] - 한국경제",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yYkhfalcyNFpyM1U2Yl9LMllSRDYwNnpQV3pKQ0VwQ1U5UHpPUFRhcjBCZlF0RWwzXzFFM3dVV1QweW9Ca2JMX01XS2diaFozdHgtSlNNZ0tCdw?oc=5"
+      "title": "미국증시 전망, 선물 동반 상승…엔비디아 강세·마이크론 약세, 국채금리 5% 변수 - 톱스타뉴스",
+      "source": "톱스타뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qYi15Ym4zS2ZiQ1k2OXVKYkZuOGs3VDE0VkxfYVFLWHcxSk0tdVV3MVRYU2JDSzktaVVBdGtfZDhQZGlNZTMxSWRpbkdaSWFHM2duRmotdWNDT0dXS3Npc0ZqYVc0YnBpLV9ZM1RsUjZOQQ?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국 증시 강세에도 하락 출발…5,100대서 등락 - 연합뉴스TV",
-      "source": "연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGWVhCdW5UWnBrZlNldC1pdXhVYUVDaVlCUkJHXzE0SXZUNWxoRlNtVXJOeEM5WHp2SXJJTEdpRmhtOTJVbkdRdnBhb2FiaC1vaVYyUDJjckRVWkQyWk1oaXJnb0pDcTg?oc=5"
+      "title": "미국증시 나흘연속 상승...빅테크주 강세 지속, 산타랠리는? - 초이스경제",
+      "source": "초이스경제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50eG9TOUl0bjNPdkZhVEJVMDNvVmhFSks3X05WZjdVN0p6XzY4Q3U5TkJFcUZCVmY0MlF1eFZmUmc0THpMaTV6UjFjT2UxMkxTZm1tRkZId2d5MldUdWotSktyTmoyckVWcTNNQTBrc0rSAXNBVV95cUxON3ZfMkdDNzE3UG1mSjBkV1JoWnpaSHljaUNHMTF5YjFhN3dZLWp6bEZtQzVBWlZLTU00cWhqZFlPa3dpQmVjb1pqaGo2TUYzVFplNlRqdk1TTkpaSGdzVGJrVXpFYnJmdHAxc2RmRW8zOHJr?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
