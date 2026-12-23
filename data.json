@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-23T09:46:57Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.23 18:46 (한국시간)",
+  "updatedAtISO": "2026-12-23T17:09:22Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.24 02:09 (한국시간)",
   "us10y": 5.02,
   "us30y": 5.41,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1339.54,
-  "usdJpy": 161.75,
-  "jpyKrw100": 828.13,
+  "usdKrw": 1338.74,
+  "usdJpy": 161.89,
+  "jpyKrw100": 826.93,
   "indices": {
     "kospi": {
       "value": 5223.44,
@@ -20,24 +20,36 @@
       "changePct": -0.5
     },
     "sp500": {
-      "value": 7318.07,
-      "changePct": -0.42
+      "value": 7333.24,
+      "changePct": 0.21
     },
     "nasdaq": {
-      "value": 24745.98,
-      "changePct": -1.08
+      "value": 24834.7,
+      "changePct": 0.36
     },
     "sox": {
-      "value": 9662.64,
-      "changePct": -4.57
+      "value": 9632.32,
+      "changePct": -0.31
     }
   },
   "issues": [
     {
       "tag": "시장 뉴스",
+      "title": "요즘 증시의 선택은 '안정형'일까, '성장형'일까? - 네이버페이 머니스토리",
+      "source": "네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DUU9jRUZoSGI0eWNaOTdmZUltRUpwX0NKOHpQay14UjYxbmJ5OVVZR0Jad0thdnBpOFQ2TERvVFB3b2dBekItdHJRZmQ3MXEwc1V4QkpWZ3RjUQ?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 - 뉴스토마토",
       "source": "뉴스토마토",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "증시 약세에 美 지수 상품·‘파킹형 ETF’에 돈 몰려 - Chosunbiz",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGduMUQtYzM0Ry1HWWpwVDJSS0NQdWFUakhic3doc3FNOWN0ekRCT3dxZ2lYbEQyUnBJeHE1Rm05RzZ5Znh4QWI4RF9vR01HNmsybVFHLUlua2czVGFfZkVmSGwtYXpmSWdoNVRrakhfeFpIakVSNUxkSTRSSVROT0JnUzdvRHZt0gGcAUFVX3lxTE40VTc0OFNsX09ydjdsU3Y5am9ydGNZZ21fcE42b0RPd3ItZ0lSMFV5NHF1Zy0zUGZCZHF3ZTNTT0U2Z2wtZmpxNXczVGtFTlJ2YVNHWmRqc00wSE1xZzRJYzJVVjZycW5ySHhpTkEwUndQWGdFaFM2a1VxUWlGWW5ZaTFwWDFjNHhkalZJZjQzVkJyOTR5eTZEbVNwVg?oc=5"
     },
     {
       "tag": "시장 뉴스",
@@ -50,18 +62,6 @@
       "title": "[미국증시] 中 빅테크 인텔로 선회…200만개 구매 약속 - 자본시장뉴스",
       "source": "자본시장뉴스",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1RkZtNF85Y2UtZmlHd0g2WEkwcDFKLTNsQy13S21DYWY0VkE3Yk1wV3FhQ0RyQTRlN2NkVUhfaHdGNGJSMGVJRkd2Ry12UVlON3RYdDV2Tkhac2l5a0NXODFxaS1PVTlr?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[亞증시-종합] 美 반도체 규제 우려에 혼조…臺 급락·港 상승 - KB Think",
-      "source": "KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6Q0xsV2FmRHpCLUhUUy1hamJIRVBRcUtZQlhDXzYtU3NvM2FtLW5pbWtFNlh5ZUVaQmlBRDlHWkJ6WWp1cGk5NlB6ek1xVEtlX0RjT1pPRWhmbHpiRXVGVG9XOURiYWZuNm5lTnVUUEhwUQ?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\" - 연합뉴스",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
