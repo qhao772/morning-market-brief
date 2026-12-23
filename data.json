@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-22T21:51:31Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.23 06:51 (한국시간)",
+  "updatedAtISO": "2026-12-23T02:04:36Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.23 11:04 (한국시간)",
   "us10y": 5.02,
   "us30y": 5.41,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1336.92,
-  "usdJpy": 161.67,
-  "jpyKrw100": 826.94,
+  "usdKrw": 1337.46,
+  "usdJpy": 161.69,
+  "jpyKrw100": 827.2,
   "indices": {
     "kospi": {
-      "value": 5173.41,
-      "changePct": -2.21
+      "value": 5218.86,
+      "changePct": 0.88
     },
     "kosdaq": {
-      "value": 744.27,
-      "changePct": -1.97
+      "value": 737.42,
+      "changePct": -0.92
     },
     "sp500": {
       "value": 7318.07,
@@ -35,9 +35,15 @@
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "[미국증시] 성장주가 가치주보다 싸다…금융위기 후 처음 - 자본시장뉴스",
+      "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 - 뉴스토마토",
+      "source": "뉴스토마토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "[미국증시] 中 빅테크 인텔로 선회…200만개 구매 약속 - 자본시장뉴스",
       "source": "자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XNTZ4ek5ycDdVUEVGZ3hCQzRielpvVncyZ1BBNjVrclp4TmFGYmdtNlRUU3NJTGQ0d3RzbW9ONFZfVm5JeVdiZ0c5VHdIclZXbWlXeHdOQnhETllhV2F3T0NFRFl1b0pP?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1RkZtNF85Y2UtZmlHd0g2WEkwcDFKLTNsQy13S21DYWY0VkE3Yk1wV3FhQ0RyQTRlN2NkVUhfaHdGNGJSMGVJRkd2Ry12UVlON3RYdDV2Tkhac2l5a0NXODFxaS1PVTlr?oc=5"
     },
     {
       "tag": "시장 뉴스",
@@ -47,21 +53,15 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "AI·반도체주 반등에 다시 살아난 미국 증시 - 네이버페이 머니스토리",
-      "source": "네이버페이 머니스토리",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9INE1sX1ZjN2FZeDlDQXEyUVdNXzV5bjZyelZGcEpXczRjRTQxU1JiQkdLWWhxYjJjWGFHOFc0S2pkVXJwODVBSHNaVVJ2TVZGTUE?oc=5"
+      "title": "AI 칩 수출 규제에 美 증시 하락…미국 주식 선물 보합 - Investing.com 한국어",
+      "source": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EcExkT1RkYi0yUlhkMGFxTldKal82T2JaSkJ0RFY0OUtocWpPS3AtdFgya2s3RmJNZV9jaHVoSWtNdEpSalFZREVxcWVNOU05U0NReVNuSFZfOEYyUlpkRDBlRHdicGFYLVZyTWlrV1o?oc=5"
     },
     {
       "tag": "시장 뉴스",
       "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\" - 연합뉴스",
       "source": "연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "산타 랠리 주춤하나…미국 증시 약세론자들 물러서지 않아 - Investing.com 한국어",
-      "source": "Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CMldlSVlRRk9sQ1pBckhwQWxKWXJEWXhpdEFMSXRKQkVMTm13TFpoWHF0amZuTGQ4ZTZKZjJMOGI1NlhWWFA4Z2h4a1JyVXFpUFV6SWRodk9iaUI1WDhZQlhCTW9SejQyNzlaQkdSbU0?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
