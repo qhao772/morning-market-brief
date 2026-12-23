@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-23T02:04:36Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.23 11:04 (한국시간)",
+  "updatedAtISO": "2026-12-23T09:46:57Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.23 18:46 (한국시간)",
   "us10y": 5.02,
   "us30y": 5.41,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1337.46,
-  "usdJpy": 161.69,
-  "jpyKrw100": 827.2,
+  "usdKrw": 1339.54,
+  "usdJpy": 161.75,
+  "jpyKrw100": 828.13,
   "indices": {
     "kospi": {
-      "value": 5218.86,
-      "changePct": 0.88
+      "value": 5223.44,
+      "changePct": 0.97
     },
     "kosdaq": {
-      "value": 737.42,
-      "changePct": -0.92
+      "value": 740.53,
+      "changePct": -0.5
     },
     "sp500": {
       "value": 7318.07,
@@ -41,21 +41,21 @@
     },
     {
       "tag": "시장 뉴스",
+      "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네 - 매일경제 마켓",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90QVExb0djeGdHSEl6cVBaWDk0N0xwQVh5NldabXJzNlFlZ09jN0s0NjVvXzduTExBWHd1bTFuak1jeVhYeWxfcjBQSWNGLUdBRXc?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "[미국증시] 中 빅테크 인텔로 선회…200만개 구매 약속 - 자본시장뉴스",
       "source": "자본시장뉴스",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1RkZtNF85Y2UtZmlHd0g2WEkwcDFKLTNsQy13S21DYWY0VkE3Yk1wV3FhQ0RyQTRlN2NkVUhfaHdGNGJSMGVJRkd2Ry12UVlON3RYdDV2Tkhac2l5a0NXODFxaS1PVTlr?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "미국증시 마감 1시간 前...나스닥 & 반도체주 '급락', 4대지수 '하락' - 초이스경제",
-      "source": "초이스경제",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvTzQ4MTVtRDdiNkRob25fcTNEaG4tOS0wM25fdEFtNUczMlFUM24zc0duc1h2M0dXSk9vcjRYaGdJbHpGVzNlbUVfY1V4d1FaUTFkNTJCT2F4VDJISzl4cFcxLW9VblBLbEFvalhqY27SAXNBVV95cUxOcTF0M2MwYjM2aGh4b1A1MjZFMEo5RUNfUW5ZNXgtVjZZOG5adjBVVmZqQ1NVZDVQVENtdVpUY2x1Z1E3ZktuRnRLTTlTS1pVbEtuSHlKYkY2WUNqMW1kcHd6cE5jdG1ReG9sTUhFMHpMYURR?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "AI 칩 수출 규제에 美 증시 하락…미국 주식 선물 보합 - Investing.com 한국어",
-      "source": "Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EcExkT1RkYi0yUlhkMGFxTldKal82T2JaSkJ0RFY0OUtocWpPS3AtdFgya2s3RmJNZV9jaHVoSWtNdEpSalFZREVxcWVNOU05U0NReVNuSFZfOEYyUlpkRDBlRHdicGFYLVZyTWlrV1o?oc=5"
+      "title": "[亞증시-종합] 美 반도체 규제 우려에 혼조…臺 급락·港 상승 - KB Think",
+      "source": "KB Think",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6Q0xsV2FmRHpCLUhUUy1hamJIRVBRcUtZQlhDXzYtU3NvM2FtLW5pbWtFNlh5ZUVaQmlBRDlHWkJ6WWp1cGk5NlB6ek1xVEtlX0RjT1pPRWhmbHpiRXVGVG9XOURiYWZuNm5lTnVUUEhwUQ?oc=5"
     },
     {
       "tag": "시장 뉴스",
