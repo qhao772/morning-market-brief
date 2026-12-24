@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-24T11:19:30Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.24 20:19 (한국시간)",
+  "updatedAtISO": "2026-12-24T18:37:36Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.25 03:37 (한국시간)",
   "us10y": 5.02,
   "us30y": 5.41,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1334.35,
-  "usdJpy": 161.96,
-  "jpyKrw100": 823.86,
+  "usdKrw": 1333.48,
+  "usdJpy": 161.87,
+  "jpyKrw100": 823.82,
   "indices": {
     "kospi": {
       "value": 5246.43,
@@ -20,16 +20,16 @@
       "changePct": -0.45
     },
     "sp500": {
-      "value": 7378.44,
-      "changePct": 0.82
+      "value": 7430.93,
+      "changePct": 0.71
     },
     "nasdaq": {
-      "value": 25028.96,
-      "changePct": 1.14
+      "value": 25187.15,
+      "changePct": 0.63
     },
     "sox": {
-      "value": 9831.26,
-      "changePct": 1.75
+      "value": 9743.25,
+      "changePct": -0.9
     }
   },
   "issues": [
@@ -59,9 +59,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합) - 연합뉴스",
+      "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\" - 연합뉴스",
       "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40N2thQ0k3T1FlMWNHMVZHbFlVMHB1T0ZvaFJYdW1RTnlkbUtwR1Nzb3lzVGF0YTBOWUFHTG1MZ1E3dTE0Ui15NFo4U3JUM2FrcFpmYnQ5d3J2SjjSAWBBVV95cUxNMHo1V2xYWHY3Y2w2czJMaEVPRDEzR2VrNE5MalFZRnJ5NkhzMUt0OWIzc0tSOXpsd0g3Vkh3Y29BNGtFU25rbmpzcXpZZzhEWGkwRjZyMnliOUo0Tzd2NHc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
