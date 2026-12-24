@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-24T03:06:29Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.24 12:06 (한국시간)",
+  "updatedAtISO": "2026-12-24T11:19:30Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.24 20:19 (한국시간)",
   "us10y": 5.02,
   "us30y": 5.41,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1334.93,
-  "usdJpy": 161.77,
-  "jpyKrw100": 825.21,
+  "usdKrw": 1334.35,
+  "usdJpy": 161.96,
+  "jpyKrw100": 823.86,
   "indices": {
     "kospi": {
-      "value": 5260.19,
-      "changePct": 0.7
+      "value": 5246.43,
+      "changePct": 0.44
     },
     "kosdaq": {
-      "value": 737.57,
-      "changePct": -0.4
+      "value": 737.23,
+      "changePct": -0.45
     },
     "sp500": {
       "value": 7378.44,
@@ -35,33 +35,33 @@
   "issues": [
     {
       "tag": "시장 뉴스",
+      "title": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세' - 베이비타임즈",
+      "source": "베이비타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14RFcxbGpYZlFfNzBFNHM0Y1dHMjdsN1dTWThGZkdCaVRvOUhXbHZOcTFuM0F0OHVhbEpGT3ZzSVpodFRiWDNXOWRDZXJacXVEMGxLb2N3b0tpektFSmxjcGNfeEp6NkhiaHhUb2N3?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수 - 자본시장뉴스",
       "source": "자본시장뉴스",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrdDVoSHNnSGUyYTluTVdLRzNwLVJHZ19BS2tBQmtCQmJ4NE5IRmdVT3JMNXo1cGdZVkVDRlYteXhUYXRtZVRTSVdYT0ItaU42YUZYWTdUVGdHTDZKTUxMYXlGck9ZbW1m?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세' - 베이비타임즈",
-      "source": "베이비타임즈",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SOGlubFJ3NGlpNHp1ZFhvQVhOaUFsckZlUFlzQlhaY3JLTVpZNjUtRVdxWE9NdGM3Rk8zbWlDcFBHYTJsTTVGdFN4eDEzNFhoX0VONGpnM3VTd3UxM0JzbHlnRUg2bDNGYUt5Sw?oc=5"
+      "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 - 뉴스토마토",
+      "source": "뉴스토마토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "[중국증시-마감] 美·中 무역 휴전 연장에 반등 - KB Think",
+      "source": "KB Think",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLLUgyNHptb0duTS1SdWxadHAyckQyTzFnaEFfejd6VjN0VHMzSjZjMHpGM3FkV0h0azlaczhEeWNfbUREVEo1VWZsdkIzclhfT3pYRm5MV1o2SVhodnJIUE0wUFJmX3hjR2Z3NThNRWhwdw?oc=5"
     },
     {
       "tag": "시장 뉴스",
       "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합) - 연합뉴스",
       "source": "연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40N2thQ0k3T1FlMWNHMVZHbFlVMHB1T0ZvaFJYdW1RTnlkbUtwR1Nzb3lzVGF0YTBOWUFHTG1MZ1E3dTE0Ui15NFo4U3JUM2FrcFpmYnQ5d3J2SjjSAWBBVV95cUxNMHo1V2xYWHY3Y2w2czJMaEVPRDEzR2VrNE5MalFZRnJ5NkhzMUt0OWIzc0tSOXpsd0g3Vkh3Y29BNGtFU25rbmpzcXpZZzhEWGkwRjZyMnliOUo0Tzd2NHc?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "미국 증시 다우 5만선 회복, 근원 PCE 물가 3.4% 3년 최고에도 나스닥 1.14% 상승 - 제민일보",
-      "source": "제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wMXBVOTJiUS1Ub3RiYmRrNUVqWE9qaWRKNjhMNjNuQkZxOWZURW9JM085NVdqV1ZXVWxWcUZBUGN3OVBQVm9jak0yZEhUSXJOcXJ1NlhUb1NIUTVId1ktVVV4UVZ6cjQ?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 - 뉴스토마토",
-      "source": "뉴스토마토",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
