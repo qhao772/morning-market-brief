@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-25T13:29:53Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.25 22:29 (한국시간)",
+  "updatedAtISO": "2026-12-25T19:41:29Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.26 04:41 (한국시간)",
   "us10y": 5.02,
   "us30y": 5.41,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1342.14,
+  "usdKrw": 1335.52,
   "usdJpy": 161.8,
-  "jpyKrw100": 829.51,
+  "jpyKrw100": 825.41,
   "indices": {
     "kospi": {
       "value": 5246.43,
@@ -35,15 +35,15 @@
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째 - KBS 뉴스",
-      "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94dUtNSkFjOFhCcjZQZDNaSnJiVjNydkYyc0M1ZEFkYnlMR0pCNVpIbnFUblNQd1Q5bzBJNzVMZElkS3RkbkRGenItQ3Y2Y2VDb3U4ZGhQNWo2TmxiX0FhQTZrMlczdw?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
       "title": "내년 미국 증시 전망 양극화…S&P500 7000~9000 - 전남일보|진일보",
       "source": "전남일보|진일보",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDM3ZTlBLVh5TjhtODBMVk9ZMlNrMUVJX00wNldvT2VVbUFTdEx0NWV1N2R1cW9XcDkwWVZjemdrM3RpRnJVRmlIUW9LNzJCclZMSG9mSzVnMXZ1UGJxVUpwQXJtZVBLcExkR0s4SQ?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째 - KBS 뉴스",
+      "source": "KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94dUtNSkFjOFhCcjZQZDNaSnJiVjNydkYyc0M1ZEFkYnlMR0pCNVpIbnFUblNQd1Q5bzBJNzVMZElkS3RkbkRGenItQ3Y2Y2VDb3U4ZGhQNWo2TmxiX0FhQTZrMlczdw?oc=5"
     },
     {
       "tag": "시장 뉴스",
@@ -59,9 +59,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "[1225주요일정] 국내·홍콩·대만·영국·프랑스·독일·미국 증시 휴장 - 인포스탁데일리",
-      "source": "인포스탁데일리",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55R29WV1FlZnlqVzdwbEtrcFJ2VUtHcmt0TmpidGJvQkpfNnlRcndGY21yV1ZCeVJ6NjF6NzlQWU1RYWlTRVViM0tfMmtCUTBGVnFFTE5RNVNacllNeEFKQXIwSU5hT21sWkpDQ1Q3aEo2V1ktLXc?oc=5"
+      "title": "미국 주식 20% 올라도 손해라고?…서학개미 덮친 환율 복병 - 경북매일",
+      "source": "경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52c01wNHlZcGw1VGpWQXVlbHlUUEd1NElZb3FwQW1PZS1CVnBJNGd4VnNPQnhLblF5dzEyNnFEdW1Dc1IwclJTZHQ1SVFnNVA5T0pVdmpnSmZqQQ?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
