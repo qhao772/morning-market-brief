@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-24T23:24:06Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.25 08:24 (한국시간)",
+  "updatedAtISO": "2026-12-25T05:40:16Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.25 14:40 (한국시간)",
   "us10y": 5.02,
   "us30y": 5.41,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1332.99,
-  "usdJpy": 161.94,
-  "jpyKrw100": 823.15,
+  "usdKrw": 1333.16,
+  "usdJpy": 161.93,
+  "jpyKrw100": 823.31,
   "indices": {
     "kospi": {
       "value": 5246.43,
@@ -35,33 +35,33 @@
   "issues": [
     {
       "tag": "시장 뉴스",
+      "title": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째 - KBS 뉴스",
+      "source": "KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94dUtNSkFjOFhCcjZQZDNaSnJiVjNydkYyc0M1ZEFkYnlMR0pCNVpIbnFUblNQd1Q5bzBJNzVMZElkS3RkbkRGenItQ3Y2Y2VDb3U4ZGhQNWo2TmxiX0FhQTZrMlczdw?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "내년 미국 증시 전망 양극화…S&P500 7000~9000 - 전남일보|진일보",
+      "source": "전남일보|진일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDM3ZTlBLVh5TjhtODBMVk9ZMlNrMUVJX00wNldvT2VVbUFTdEx0NWV1N2R1cW9XcDkwWVZjemdrM3RpRnJVRmlIUW9LNzJCclZMSG9mSzVnMXZ1UGJxVUpwQXJtZVBLcExkR0s4SQ?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "느낌이 쎄합니다..미국 증시 조정을 대비하세요 - 연합인포맥스",
       "source": "연합인포맥스",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCUTdTMXBHQmlnWldiMmpmbDZvSDZfcUIzVTJZblNTZU54UVpkR0VWNzBibTQ4ZTBlNko0bzlDT28tLVRick1OMVhqUGxoVWtRa3Rhc3h6LXo5bkdFNGd6VGJnWGEzWWh5Z1c3dFZIMzPSAXRBVV95cUxNZ213U3hxLWIxazVGR1VIMkRQNTdUeF8xM3JsYnpqTUZMLWN1djVQU3l1RnowWm9LS1FFdklXRHhvYklXUWlBX3BNQWFBdzBXNU9lTjBXOG5VS1BrUUZFOWNlc3VVbEtZM183QTVfSTM2N3FqQQ?oc=5"
     },
     {
       "tag": "시장 뉴스",
+      "title": "[미국증시] S&P500 7400 돌파…손정의 거품론 반박 - 자본시장뉴스",
+      "source": "자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLZEdWY05BV2N5Y01qS19YUW9QQVBhN2hHSUJfY0x2X0RFNFV6RVBOWllpczhtNGkya2pRb25YOS1PQXhSTEhWVGpIUG1FUlNkdlhZZ2NUaXU0SGY1TDdDUjNPeTJoemM3?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "[1225주요일정] 국내·홍콩·대만·영국·프랑스·독일·미국 증시 휴장 - 인포스탁데일리",
       "source": "인포스탁데일리",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55R29WV1FlZnlqVzdwbEtrcFJ2VUtHcmt0TmpidGJvQkpfNnlRcndGY21yV1ZCeVJ6NjF6NzlQWU1RYWlTRVViM0tfMmtCUTBGVnFFTE5RNVNacllNeEFKQXIwSU5hT21sWkpDQ1Q3aEo2V1ktLXc?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "내년 美증시 전망 '극과 극'…격차 금융위기 이후 두번째 - 연합뉴스",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DYXJGQWlPSllFQ1JKTlpRQzNfYjFmNG9yM2VKUFdNQUFoN2tRekZpanpYU0R6UmZvUS1jU29WTGlQQ3pZSmRqOXU1d3pZYzZBNFhRRFpKT1BMSVU?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세 - KB Think",
-      "source": "KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfa3pJR1VaVXpZNkRsZEpfYXFIWkUxYXktTkRaV3lETHRBRUxXcS1mb0hmSnV4TG1YamJCaHNkdmR0Y3UwbmhjQ0VFbU9lQ0t0NXRTZGkzLU9VdDNETW81N09IcTM0Q3lmU3JSeUx3S1ltdw?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "뉴욕증시, 산타랠리는 온다! (12/23 미국장) - 네이버 프리미엄콘텐츠",
-      "source": "네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTZHclk0OGdjYld6eE9IakdoYV9LZmFUcEZCMnhPYVNGWURmVDJDWnU2aXFINDFxZnl6UkhXckZiaGxQRDQ0blZJdW5uTzVmTFUxekFlSzZpdEFSZzdMWXRBa2h0YjNValBBeXJZMTVaQkFmSHpXZlFjNVdlUnVCUG1scw?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
