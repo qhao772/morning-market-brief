@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-28T00:51:55Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.28 09:51 (한국시간)",
+  "updatedAtISO": "2026-12-28T07:55:43Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.28 16:55 (한국시간)",
   "us10y": 5.02,
   "us30y": 5.41,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1335.82,
-  "usdJpy": 161.91,
-  "jpyKrw100": 825.03,
+  "usdKrw": 1339.78,
+  "usdJpy": 162.68,
+  "jpyKrw100": 823.57,
   "indices": {
     "kospi": {
-      "value": 5191.16,
-      "changePct": -1.05
+      "value": 5139.09,
+      "changePct": -2.05
     },
     "kosdaq": {
-      "value": 741.02,
-      "changePct": 0.51
+      "value": 737.7,
+      "changePct": 0.06
     },
     "sp500": {
       "value": 7430.93,
@@ -35,33 +35,33 @@
   "issues": [
     {
       "tag": "시장 뉴스",
+      "title": "[2027 미국 증시 전망] AI 수익성 의구심에 긴축 부담까지…월가, 내년 증시 전망 줄하향 - 투데이신문",
+      "source": "투데이신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4VFl3RklKWklHY3YxUGtIam1PVkhGWmZLcEttakdSWE0xRUJ4OXIxdkpPbml5eUhxVk41WXlKTmRtWkw0M21tekdfVnctY2V3cDFueTF2cU9hcEdzd1U0QlBydmswZHREbTln0gFvQVVfeXFMTy10R3lDMXdmaWNWczc2WG9xbnlnbDFCMkRiV1NzTHk2OXpqOEJGOGZMaVlrbE9TaVF1cVZtdlRwRzlzZTBjNkdIdkg4MmpudVRVUzZjU1p4Wlp5aGMwTnVINjE1eTI1ZG5MUGhuQ3c0?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
       "title": "美증시 가치주, 성장주 이겼다…닷컴버블 이후 연간 최대폭 역전 - 연합뉴스",
       "source": "연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HS1kyRjR1SzBDMU93X3EyRHZJcjZ4dHVFWnlzTU1BeWVOLV9jWGJHWlU0WnNQc3lSeHd0dm1hVUhvcTNTUjBzaWFRNklqRFFtRHRZNXZMdWFPd1XSAWBBVV95cUxQUGttelpxNVh2ZUliZm9JNUhRRlNqUnlCTzRZTlZqOUxkc3B0VHVSMHc0YXhFMG9zTUJoMVhaM2ZRNDdqTVlBQkZGNTZSWmIybE5CME96andJZlY5RWdCbGE?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "12월 28일(월) 오전 브리핑(미국 증시) - 데일리바이트",
-      "source": "데일리바이트",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcnBpRmU4ZmVKVDRWWkxwX2JpOG1uU283ZzBCaEJnZVlwYTRCMFBnaEJ4SmpXcXdKNjl2OXhCQmNoX0dzSmtpNnFjR2duOE5mX3hvTUNETzdRRjhGbkhxbkJVNmpzR3JYcFNDZkJSRnpFd1NFYmoyYVRUN05FUmpLYnRB?oc=5"
+      "title": "서학개미 유턴 작전 ‘용두사미’…주식도 레버리지도 다시 미국으로 - 중앙일보",
+      "source": "중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Pc1c2Ni1xb3NtSXVxendUZkVjQS1ZLVd4Vm4wNnM0bU9pQW1FYmZHQVFxT1kwLWwzZW45VWx4Q1VmY1VSdW94NEdOUTZUNW1fSXN6TXJB?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "日 증시, 반도체 수출통제 우려에도 장 초반 반등 - KB Think",
-      "source": "KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XTmd5cjBRME9SbDlaUGM4TWYtR1QxRHlLTGJrbmxSYjdyT2RMMno1Yi00LXVNQ1BKaHlpbzVfcW5qMTNMaVk0aHhqdlhmMXlOX1hVZnU1dFdoMHN1YktiWFJZa19PYlRQTmFRQ3JqdzBDdw?oc=5"
+      "title": "미중 무역 휴전 연장에 뉴욕증시 상승세 - 네이버페이 머니스토리",
+      "source": "네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEZ0FQUE40THFrQ0RYa3ZTM3E5TENGSG5CanpOZy0wYVEyZ0xKZzRadGtpbzR6dFByV2JNdzNqNGpPUzJETjVPX01wazJmQWh5VXc?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "불확실한 증시에도 장기 일감 탄탄… 2027년 주목할 미국 방산주 3선 - 뉴스투데이",
-      "source": "뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52NGRPeExZWUlPUk1RaHhDaXBkcmt2WGplbFkzWXdRV0JiaFdEdHZnN0NraVNwdU9FMXpmWDY3UGFoZjRBUnJUbzJTYXNHeGNnN2ZxaFRJei02TkZmd3c?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "내년 미국 증시 전망 양극화…S&P500 7000~9000 - 전남일보|진일보",
-      "source": "전남일보|진일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDM3ZTlBLVh5TjhtODBMVk9ZMlNrMUVJX00wNldvT2VVbUFTdEx0NWV1N2R1cW9XcDkwWVZjemdrM3RpRnJVRmlIUW9LNzJCclZMSG9mSzVnMXZ1UGJxVUpwQXJtZVBLcExkR0s4SQ?oc=5"
+      "title": "미국 대표 3개 지수로 장기투자…미래에셋, TIGER 미국3개지수액티브 ETF 인기몰이 - 매일경제 마켓",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52ZkNNU3VDM3V0TGw0cjE2RUtXQUdaTC15TTBWMVNxeUtjSnoyWjZ3eHhqWDRSZlhGSXFPQzJrcG1tQ0FsLXVoMlBuQ1RwYWZvLXc?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
