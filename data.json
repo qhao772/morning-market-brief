@@ -1,23 +1,23 @@
 {
-  "updatedAtISO": "2026-12-27T20:34:28Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.28 05:34 (한국시간)",
+  "updatedAtISO": "2026-12-28T00:51:55Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.28 09:51 (한국시간)",
   "us10y": 5.02,
   "us30y": 5.41,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1332.78,
-  "usdJpy": 161.8,
-  "jpyKrw100": 823.72,
+  "usdKrw": 1335.82,
+  "usdJpy": 161.91,
+  "jpyKrw100": 825.03,
   "indices": {
     "kospi": {
-      "value": 5246.43,
-      "changePct": 0.44
+      "value": 5191.16,
+      "changePct": -1.05
     },
     "kosdaq": {
-      "value": 737.23,
-      "changePct": -0.45
+      "value": 741.02,
+      "changePct": 0.51
     },
     "sp500": {
       "value": 7430.93,
@@ -35,33 +35,33 @@
   "issues": [
     {
       "tag": "시장 뉴스",
-      "title": "[증시 PICK] 미국에선 166만원인데 한국에선 117만원…SK하이닉스 주가 왜 이렇게 다를까 - 데일리25",
-      "source": "데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JUHo2RGI4REVxb3RRUDVRQlFqYkZVZ3RocHNYRmpFTW9fT1FQUktZdGpnUFRIbkxJUmRycGhjcWQzd0ZvMkEzZU1fRHp3MUw3RVo3WTNTaEY5ZjRvMHFnaHhMeVRoTmpEcmlQX0xB?oc=5"
+      "title": "美증시 가치주, 성장주 이겼다…닷컴버블 이후 연간 최대폭 역전 - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HS1kyRjR1SzBDMU93X3EyRHZJcjZ4dHVFWnlzTU1BeWVOLV9jWGJHWlU0WnNQc3lSeHd0dm1hVUhvcTNTUjBzaWFRNklqRFFtRHRZNXZMdWFPd1XSAWBBVV95cUxQUGttelpxNVh2ZUliZm9JNUhRRlNqUnlCTzRZTlZqOUxkc3B0VHVSMHc0YXhFMG9zTUJoMVhaM2ZRNDdqTVlBQkZGNTZSWmIybE5CME96andJZlY5RWdCbGE?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째 - KBS 뉴스",
-      "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aOFRWN2Z6dGxlcm5tRWNqZms5UXJtMjZrdkUwMVpOZ2k3cVBPM0c4VXpuczRGcTJMZUZYUDJpbVhqNTczYjJ4QUIxMTRhQzZQVklHNV9BWm92RUU?oc=5"
+      "title": "12월 28일(월) 오전 브리핑(미국 증시) - 데일리바이트",
+      "source": "데일리바이트",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcnBpRmU4ZmVKVDRWWkxwX2JpOG1uU283ZzBCaEJnZVlwYTRCMFBnaEJ4SmpXcXdKNjl2OXhCQmNoX0dzSmtpNnFjR2duOE5mX3hvTUNETzdRRjhGbkhxbkJVNmpzR3JYcFNDZkJSRnpFd1NFYmoyYVRUN05FUmpLYnRB?oc=5"
     },
     {
       "tag": "시장 뉴스",
-      "title": "[미국증시] GDP 전망 0.8%로 뚝…서비스 소비 식었다 - 자본시장뉴스",
-      "source": "자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyS09LQWFKYkw5NjR6ZkxmdVlxU1Q2V1BhV1NqZy1sSVBkak5rWHNvdDNsNW0tdS1CQ1ZqRG5DUlp0Rjg0LXZfbm9TVFlMbDJtQWtqQWszRUtocTk4Y290RVBqbjVKYXJT?oc=5"
+      "title": "日 증시, 반도체 수출통제 우려에도 장 초반 반등 - KB Think",
+      "source": "KB Think",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XTmd5cjBRME9SbDlaUGM4TWYtR1QxRHlLTGJrbmxSYjdyT2RMMno1Yi00LXVNQ1BKaHlpbzVfcW5qMTNMaVk0aHhqdlhmMXlOX1hVZnU1dFdoMHN1YktiWFJZa19PYlRQTmFRQ3JqdzBDdw?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "불확실한 증시에도 장기 일감 탄탄… 2027년 주목할 미국 방산주 3선 - 뉴스투데이",
+      "source": "뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52NGRPeExZWUlPUk1RaHhDaXBkcmt2WGplbFkzWXdRV0JiaFdEdHZnN0NraVNwdU9FMXpmWDY3UGFoZjRBUnJUbzJTYXNHeGNnN2ZxaFRJei02TkZmd3c?oc=5"
     },
     {
       "tag": "시장 뉴스",
       "title": "내년 미국 증시 전망 양극화…S&P500 7000~9000 - 전남일보|진일보",
       "source": "전남일보|진일보",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDM3ZTlBLVh5TjhtODBMVk9ZMlNrMUVJX00wNldvT2VVbUFTdEx0NWV1N2R1cW9XcDkwWVZjemdrM3RpRnJVRmlIUW9LNzJCclZMSG9mSzVnMXZ1UGJxVUpwQXJtZVBLcExkR0s4SQ?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "느낌이 쎄합니다..미국 증시 조정을 대비하세요 - 연합인포맥스",
-      "source": "연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCUTdTMXBHQmlnWldiMmpmbDZvSDZfcUIzVTJZblNTZU54UVpkR0VWNzBibTQ4ZTBlNko0bzlDT28tLVRick1OMVhqUGxoVWtRa3Rhc3h6LXo5bkdFNGd6VGJnWGEzWWh5Z1c3dFZIMzPSAXRBVV95cUxNZ213U3hxLWIxazVGR1VIMkRQNTdUeF8xM3JsYnpqTUZMLWN1djVQU3l1RnowWm9LS1FFdklXRHhvYklXUWlBX3BNQWFBdzBXNU9lTjBXOG5VS1BrUUZFOWNlc3VVbEtZM183QTVfSTM2N3FqQQ?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
