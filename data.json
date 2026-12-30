@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-30T07:47:24Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.30 16:47 (한국시간)",
+  "updatedAtISO": "2026-12-30T15:57:17Z",
+  "updatedAtLabel": "자동 갱신: 2026.12.31 00:57 (한국시간)",
   "us10y": 5.04,
   "us30y": 5.44,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1331.55,
-  "usdJpy": 162.47,
-  "jpyKrw100": 819.56,
+  "usdKrw": 1334.28,
+  "usdJpy": 162.3,
+  "jpyKrw100": 822.09,
   "indices": {
     "kospi": {
       "value": 5177.8,
@@ -20,16 +20,16 @@
       "changePct": 2.27
     },
     "sp500": {
-      "value": 7393.4,
-      "changePct": -0.34
+      "value": 7364.94,
+      "changePct": -0.39
     },
     "nasdaq": {
-      "value": 24936.33,
-      "changePct": -0.61
+      "value": 24816.39,
+      "changePct": -0.48
     },
     "sox": {
-      "value": 9634.8,
-      "changePct": -1.94
+      "value": 9546.87,
+      "changePct": -0.91
     }
   },
   "issues": [
@@ -38,6 +38,12 @@
       "title": "반등 기대감 흔들…미국 증시 덮친 '데드크로스' [지금이뉴스] - YTN",
       "source": "YTN",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iOUhGdkFyU1g0UGd5ZXlBYW9yb0VVMjRfcnZwQzFhUnFfYXg3a3hMdnZNOUJqQVFBVUw1c2tTOFhYT0E1T0xXWncwa1REUXoxRFFGbzZ4YmNObEpPd3BPX1QxbTI3SXY2amZBX043cE1tTmY0NVE?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "올해 수익률 1위는 원유…코스피, 급등락에도 주요국중 최고수준 - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obEJkc1pwVXhmWU9QTnhsS1pqZHkwUkUtclEwZGpncDRuQVpYTEdRbm1YaGgzWWNSeVNmRGU5QmgwYUVDRGRldF9WQklsVnlqdFNnU2xiZFVIbUXSAWBBVV95cUxQOFVId3NfTjJhOUYyZ2tzZTRmcm52TjlDSVVmVmdaa0pCeWtWdHVEXzRqWUVvb19OZlJFdnJEekZicFlpdjBwc0JpS0NwY2lQN3p5MUZSVmlUQ0RyRjcwYTM?oc=5"
     },
     {
       "tag": "시장 뉴스",
@@ -53,15 +59,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "두나무, 미국 알파카와 투자 인프라 협력…토큰증권 시장 주목 - 매일경제 마켓",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRbDRGZXVEV0szZEh4QkQ1cEZLNUxyNHdaZHhTdFZYdHVkRGVXc2ZsT2pJR3pYWjA4TmVWSC1QS1k2UjR0OXhwV2JkdWZRaXBCSHc?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[서울데이터랩] 미국 증시, 기술주·반도체 약세에 일제 하락 마감 - 서울신문",
-      "source": "서울신문",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ha3VTNUJmQzFXdHdGQ1M0cU15T0hPRzN6UGRHMUFmQ1VKc2lyWG5aODFkTTR1aXg2QklBbzRybnVDNC1OY0dGN3E0Ujc1LWhUbDl0TDV0WGFwcTlreW5OYWdNUHRJQktVX0dmbVlfMA?oc=5"
+      "title": "[亞증시-종합] 기술주 약세·쿠바 주시 속 혼조 - KB Think",
+      "source": "KB Think",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WSmczU2hGNzhFdkc5TkhIdjNrejQxNjBJZXJsT0pNc0JISlpuQUdwT3J2a1pxZTBWTlVQcjR1STVMNFRxM0ROZzgyZ1N5QU5OUHI2VWtYM0FKNUJfc1ZkdjdYWjB4U09BQXgtbVZhSllGQQ?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
