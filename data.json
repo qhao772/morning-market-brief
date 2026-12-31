@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-31T10:30:17Z",
-  "updatedAtLabel": "자동 갱신: 2026.12.31 19:30 (한국시간)",
+  "updatedAtISO": "2026-12-31T18:34:20Z",
+  "updatedAtLabel": "자동 갱신: 2027.01.01 03:34 (한국시간)",
   "us10y": 5.07,
   "us30y": 5.46,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1331.37,
-  "usdJpy": 162.52,
-  "jpyKrw100": 819.19,
+  "usdKrw": 1330.09,
+  "usdJpy": 162.89,
+  "jpyKrw100": 816.57,
   "indices": {
     "kospi": {
       "value": 5177.8,
@@ -20,16 +20,16 @@
       "changePct": 2.27
     },
     "sp500": {
-      "value": 7331.44,
-      "changePct": -0.84
+      "value": 7244.75,
+      "changePct": -1.18
     },
     "nasdaq": {
-      "value": 24729.82,
-      "changePct": -0.83
+      "value": 24392.86,
+      "changePct": -1.36
     },
     "sox": {
-      "value": 9491.35,
-      "changePct": -1.49
+      "value": 9314.6,
+      "changePct": -1.86
     }
   },
   "issues": [
@@ -38,6 +38,12 @@
       "title": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요? - 네이버 프리미엄콘텐츠",
       "source": "네이버 프리미엄콘텐츠",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUxvU2ZzbWMzWFEwV242azBLNGstT2g4R2tCbTVCeF9nZ20tOXdNQlJmUzdxdDEzOG9hSmdYRnQtalRxTk5yNkdjTDdxRUZpVENEVVhrNXhQeVlNcTY2Q04xRXVjTlRfQ0pVSHlDUHpKQzFnNktWS2FTYXdSN1M1dklXTGR5b0MtVTJLTm5JTFc?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운] - 한국경제",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzY0tXYWhocmoxNG4tclNLMWd1NndMaDY3SUEySUFPNnFNMENvVUtreWhvZ1dMNmFmc1VJR1NOLW4yeGdZVWtRV2tMV1RvTkVaMUg5N3J5a21yUQ?oc=5"
     },
     {
       "tag": "시장 뉴스",
@@ -56,12 +62,6 @@
       "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락 - 전남일보|진일보",
       "source": "전남일보|진일보",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNS3dnT01Ec2FIdldNT1FGc2w0QWRmRWRMVGJ4Wi1WUnNBbjRsc2FaWWg0aFoyVWVpc3dMVHhGellUT21vNW1CemJ6MUpCNHVSTTBrNHZGeUJMNmJwRkVSVHE5VGxySmFVcDNrLWJkZw?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[서울데이터랩] 미국 증시, 연말 차익실현에 일제 하락…반도체 약세에 나스닥 0.83%↓ - 서울신문",
-      "source": "서울신문",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lSkR4cFpPRU04TDcwcmRLSkNfZWRGLVhDcnBDYnp4ZW1zbEVrcFRHWTZ6U2d1OTB3dEM3ajNXUW5NVzBCWWVtZ2tYSThNc3ljSUpDT0VUNXhUSnd0YU1SeU83T005SWNHYkQ5UUF6QQ?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
