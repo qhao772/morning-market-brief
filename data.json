@@ -1,15 +1,15 @@
 {
-  "updatedAtISO": "2026-12-31T18:34:20Z",
-  "updatedAtLabel": "자동 갱신: 2027.01.01 03:34 (한국시간)",
-  "us10y": 5.07,
-  "us30y": 5.46,
+  "updatedAtISO": "2027-01-01T00:13:37Z",
+  "updatedAtLabel": "자동 갱신: 2027.01.01 09:13 (한국시간)",
+  "us10y": 5.06,
+  "us30y": 5.47,
   "fedFundsLow": 4.0,
   "fedFundsHigh": 4.25,
   "krBase": 3.0,
   "krBaseNote": "한국은행 금융통화위원회 (변경 시 이 파일의 krBase 값을 직접 수정)",
-  "usdKrw": 1330.09,
-  "usdJpy": 162.89,
-  "jpyKrw100": 816.57,
+  "usdKrw": 1330.31,
+  "usdJpy": 162.75,
+  "jpyKrw100": 817.39,
   "indices": {
     "kospi": {
       "value": 5177.8,
@@ -20,19 +20,37 @@
       "changePct": 2.27
     },
     "sp500": {
-      "value": 7244.75,
-      "changePct": -1.18
+      "value": 7265.61,
+      "changePct": -0.9
     },
     "nasdaq": {
-      "value": 24392.86,
-      "changePct": -1.36
+      "value": 24493.17,
+      "changePct": -0.96
     },
     "sox": {
-      "value": 9314.6,
-      "changePct": -1.86
+      "value": 9339.92,
+      "changePct": -1.59
     }
   },
   "issues": [
+    {
+      "tag": "시장 뉴스",
+      "title": "빅테크 한해 성적…애플·아마존 선전, 엔비디아 최악 - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTamFnTjZtUEdWWWt5S0VaNlR1SUhGaDEzTmxSaUw0bk1VYWFCcDMyZm4taV9KVWV6clREbjF3VzF4X184UHZHMHJJbW1IZmVPTnVJWE5RYWUtZFnSAWBBVV95cUxOcHYtRkJveW9sT0xPNXZmRi1aQXFwb0t1MHl5dHR5MklPN1U4YmZxYlRsZ0k3bUlMWXY0enRFT2IzaTdidDdQRnpYTU1DdTh2MXhxVm5BM1g0eWZBMGV4RnQ?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "한미 증시 함께 쉬는 날, 올해는 1월 1일 단 하루 - 시사저널e",
+      "source": "시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrQTFmY2RUTWVWN2FRYmtfQ29VcUJUN3VKTm95c3ptRW05SHBraUIzUElZSWVVM1kxemRBYUJqOF9ncTd5RW5seC1UamkwNWJId0p2SGF6WGtRUDZOLUJEVXJidUxlY3hQa3poX2U1cVJ6d9IBdkFVX3lxTFA3RE9USlIxV2wxeXVxZUNpVFdjZXVPVjkzSi1kRm1lN21XM3FtRURoY1k2NkpwQzRVSko0REZ2cUVLRVg4dzRvQjJ0YU9wc2xQa3lZeXBIaHQ3Q2ZYVHFJdEpiRGVyWEZEY0E2VGM3U0RyQUYtRlE?oc=5"
+    },
+    {
+      "tag": "시장 뉴스",
+      "title": "美 증시 4년 연속 상승…2027년 ‘AI 거품론’ 시험대 - 경북매일",
+      "source": "경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aOUN5R3RZSTZ2QjZlOEE5VVVxR1RQY0lYdmJmNHdNLUVUdElIZjg3X1pjRnJ2Vy14dzIxck4xRFUyWlhlYW9DWU9xb29TSWUtOHhhWVRvczJxQQ?oc=5"
+    },
     {
       "tag": "시장 뉴스",
       "title": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요? - 네이버 프리미엄콘텐츠",
@@ -41,27 +59,9 @@
     },
     {
       "tag": "시장 뉴스",
-      "title": "트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운] - 한국경제",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzY0tXYWhocmoxNG4tclNLMWd1NndMaDY3SUEySUFPNnFNMENvVUtreWhvZ1dMNmFmc1VJR1NOLW4yeGdZVWtRV2tMV1RvTkVaMUg5N3J5a21yUQ?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[미국증시] 오픈AI 자체 공장 거론…코인 채굴장은 AI로 - 자본시장뉴스",
-      "source": "자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ab05vMTFZSWFTa1gtTE16M0owczJvNzFZUVJpbVdRLUdxQjNZTHJ1UTJ1SzZIZ2ZDSk5rZjJER0ZXMEFQbWhLSjROcDNqdnR3UXNwV0Z3REpjUHpRaXJ1MFpUTDRmYWR2?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\" - 연합뉴스",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBocjJiTWFkcUhjMDVmTXdrOTFKTS05LWlzWlhYNzZWQlhaTXZhN0JfNkJaS0djTGpNTjF6ZzZUSlZhS3JpMW1JMXU4WERGSVhRT1dYRHpGc2xsRU3SAWBBVV95cUxOX09MU2pWdE5CLWo4T3IxeVo0eTJBdlh0dVJ4TTNrYV9qUDNOZUw2d0NuLWRCdjRzbmhwQS02czR3Q1BjZ3FscWxQNTlrSFpBMnQxdDhQOXlMOXNTZU9TbjA?oc=5"
-    },
-    {
-      "tag": "시장 뉴스",
-      "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락 - 전남일보|진일보",
-      "source": "전남일보|진일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNS3dnT01Ec2FIdldNT1FGc2w0QWRmRWRMVGJ4Wi1WUnNBbjRsc2FaWWg0aFoyVWVpc3dMVHhGellUT21vNW1CemJ6MUpCNHVSTTBrNHZGeUJMNmJwRkVSVHE5VGxySmFVcDNrLWJkZw?oc=5"
+      "title": "[미국증시] 1월 1일 미국주식 휴장일, 왜?…한국 주식시장도 문 닫는다 - CBC뉴스",
+      "source": "CBC뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80Z2p3V0RBQnk2b0xJbnZ0N1ZlempjLUlpY1NmOHBjZi05M25SVFdkWkxBdzg2U1RPS19DSnZrV1VlSmQtT0dKT0VkTkVrcWFhM3RPTG0xNVRpa05UVDNZU25OYUtiVWcw?oc=5"
     }
   ],
   "sourceNote": "자료: FRED(연준), Yahoo Finance(환율·지수), 구글 뉴스 등 공개 데이터를 자동으로 모은 참고용 정보이며 실제 거래·투자 판단 전에는 각 기관의 공식 고시를 확인하세요."
